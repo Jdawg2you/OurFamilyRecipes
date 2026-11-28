@@ -1,5 +1,102 @@
 [
   {
+    "id": "jesses-rosemary-mixed-nuts",
+    "title": "Jesse's Rosemary Mixed Nuts",
+    "collection": "family",
+    "source": null,
+    "yield": "about 6 cups",
+    "yieldNum": 6,
+    "yieldUnit": "cups",
+    "prep": "10 min",
+    "cook": "12–14 min",
+    "total": "About 45 min with cooling",
+    "oven": "350°F",
+    "course": [
+      "Appetizers & Dips"
+    ],
+    "main": [
+      "Vegetarian"
+    ],
+    "season": [
+      "Thanksgiving",
+      "Christmas",
+      "Game Day"
+    ],
+    "method": [
+      "Make-ahead",
+      "Gluten-free"
+    ],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "lb",
+        "n": "whole cashews (about 3 1/2 cups)"
+      },
+      {
+        "q": "10",
+        "u": "oz",
+        "n": "whole almonds (about 2 cups)"
+      },
+      {
+        "q": "3",
+        "u": "oz",
+        "n": "pepitas (pumpkin seeds, about 2/3 cup)"
+      },
+      {
+        "q": "4 1/2",
+        "u": "tbsp",
+        "n": "unsalted butter"
+      },
+      {
+        "q": "4 1/2",
+        "u": "tbsp",
+        "n": "dark brown sugar"
+      },
+      {
+        "q": "1 1/2",
+        "u": "tsp",
+        "n": "chili powder"
+      },
+      {
+        "q": "2 1/4",
+        "u": "tsp",
+        "n": "kosher salt, plus a pinch to finish"
+      },
+      {
+        "q": "3",
+        "u": "tbsp",
+        "n": "fresh rosemary, chopped fine"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Pinch of cayenne, optional, for heat"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 350°F. Spread the almonds on a sheet pan and toast 4 minutes.",
+      "Add the cashews, splitting the nuts across two sheet pans so they sit in one layer. Toast 8–10 minutes more, stirring once. Scatter the pepitas over the top for the last 4 minutes; they toast fast. Watch the cashews too.",
+      "While they toast, melt the butter in your largest skillet or a Dutch oven over medium-low. Stir in the brown sugar, chili powder and salt until the sugar melts, about 1 minute. Add the rosemary and stir 30 seconds.",
+      "Tip the hot nuts and seeds into the pan and toss 1–2 minutes until everything is glossy. Toss in two batches if the pan is crowded.",
+      "Spread on parchment in one layer, sprinkle a pinch of salt, and cool completely, about 30 minutes. Break up any clumps."
+    ],
+    "notes": [
+      "Adapted from Ina Garten's Rosemary Cashews (Barefoot Contessa). Jesse's version swaps her cayenne for chili powder and adds almonds and pepitas.",
+      "Keeps airtight for up to a week, so make it a few days ahead.",
+      "Made for Thanksgiving 2026 with almonds and cashews only, so a guest with a walnut and pecan allergy could enjoy them."
+    ],
+    "people": [
+      "Jesse"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Jesse",
+      "lastName": "Stamm",
+      "side": "Stamm"
+    }
+  },
+  {
     "id": "jesses-spatchcocked-turkey",
     "title": "Jesse's Spatchcocked Turkey",
     "collection": "family",
