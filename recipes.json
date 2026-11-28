@@ -1,5 +1,352 @@
 [
   {
+    "id": "jesses-spatchcocked-turkey",
+    "title": "Jesse's Spatchcocked Turkey",
+    "collection": "family",
+    "source": null,
+    "yield": "one 20 lb turkey, serves 16–20",
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": "1 hr, over 3 days",
+    "cook": "About 2 1/4 hr for 20 lb",
+    "total": "About 3 days with brining",
+    "oven": "425°F",
+    "course": [
+      "Main Dishes"
+    ],
+    "main": [
+      "Turkey"
+    ],
+    "season": [
+      "Thanksgiving",
+      "Christmas"
+    ],
+    "method": [
+      "Make-ahead"
+    ],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": null,
+        "n": "turkey, about 20 lb, thawed",
+        "s": "Turkey"
+      },
+      {
+        "q": "55–60",
+        "u": "g",
+        "n": "kosher salt (20 tsp Diamond Crystal, 13–15 tsp Morton, or 10 tsp fine sea salt) — about 3 g per lb of turkey",
+        "s": "Dry brine"
+      },
+      {
+        "q": "2–2 1/2",
+        "u": "tsp",
+        "n": "black pepper",
+        "s": "Dry brine"
+      },
+      {
+        "q": "1",
+        "u": "tbsp",
+        "n": "brown sugar",
+        "s": "Dry brine"
+      },
+      {
+        "q": "1",
+        "u": "tbsp",
+        "n": "baking powder (not baking soda), optional, for crisper skin",
+        "s": "Dry brine"
+      },
+      {
+        "q": "1",
+        "u": "tbsp",
+        "n": "dried thyme or poultry seasoning, optional",
+        "s": "Dry brine"
+      },
+      {
+        "q": "4",
+        "u": "sticks",
+        "n": "unsalted butter, softened (1 lb)",
+        "s": "Herb butter"
+      },
+      {
+        "q": "4",
+        "u": "tbsp",
+        "n": "fresh rosemary, chopped fine",
+        "s": "Herb butter"
+      },
+      {
+        "q": "4",
+        "u": "tbsp",
+        "n": "fresh thyme, chopped fine",
+        "s": "Herb butter"
+      },
+      {
+        "q": "4",
+        "u": "tbsp",
+        "n": "fresh sage, chopped fine",
+        "s": "Herb butter"
+      },
+      {
+        "q": "4",
+        "u": "tbsp",
+        "n": "fresh parsley, chopped fine",
+        "s": "Herb butter"
+      },
+      {
+        "q": "16",
+        "u": "cloves",
+        "n": "garlic, minced",
+        "s": "Herb butter"
+      },
+      {
+        "q": "1–2",
+        "u": "tsp",
+        "n": "kosher salt (keep it low; the bird is brined)",
+        "s": "Herb butter"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "black pepper",
+        "s": "Herb butter"
+      }
+    ],
+    "steps": [
+      "If frozen, thaw in the fridge, about 1 day per 4–5 lb.",
+      "Two days ahead, spatchcock: remove the neck and giblets and pat the turkey very dry. Set it breast side down, cut along both sides of the backbone with poultry shears, and lift it out (save it and the neck for gravy stock). Flip it, spread the legs, and press hard on the breastbone until it cracks and the bird lies flat. Tuck the wing tips behind the breast.",
+      "Dry brine: mix the salt, pepper, brown sugar, baking powder and thyme. Sprinkle evenly over both sides, a little heavier on the breast and thighs, lighter on the wings. Set skin side up on a rack in a rimmed sheet pan and refrigerate uncovered on the bottom shelf for about 48 hours (24–72 hours works). Do not rinse.",
+      "Make the herb butter the same day: mash the butter, herbs, garlic, salt and pepper together until evenly green. Save about a third for green beans and rolls; refrigerate the rest in a log.",
+      "The day before roasting, let the turkey's share of butter soften 30–45 minutes. Loosen the skin over the breasts, thighs and drumsticks with your fingers, push the butter underneath, and press it flat from outside. Back in the fridge, uncovered.",
+      "Roast day: take the turkey out 1 hour ahead. Heat the oven to 425°F with a rack in the lower middle.",
+      "Roast skin side up on the rack at 425°F the whole time, roughly 6 1/2–7 minutes per pound: about 1 hr 20 min for 12 lb, 1 hr 50 min for 16 lb, 2 1/4 hr for 20 lb.",
+      "About halfway, rotate the pan front to back. If the skin is already dark brown, lay a loose sheet of foil over the breast.",
+      "Start checking with an instant-read thermometer about 30 minutes before the expected time, then every 10 minutes. It's done when the breast reads 155–160°F and the thigh 170–175°F.",
+      "Rest loosely tented with foil 30–60 minutes (it holds up to an hour, freeing the oven). Save the drippings for gravy.",
+      "Carve: legs and thighs, then wings, then lift each breast off the bone in one piece and slice crosswise."
+    ],
+    "notes": [
+      "Thanksgiving 2026: a 20 lb bird, salted Tuesday, buttered Wednesday, roasted Thursday. People raved about it.",
+      "Salt goes by weight. Spoon amounts differ by brand: Diamond Crystal is lightest per teaspoon, fine sea salt the densest.",
+      "A flattened 20 lb turkey is about 20 inches wide. Check that your pan fits the oven; if not, cut it in half down the breastbone and use two sheet pans.",
+      "Make-ahead gravy: roast the backbone and neck with an onion, 2 carrots and 2 celery stalks at 425°F for 45 min, simmer with 8 cups water or broth 2–3 hours, strain. While the turkey rests, cook 6 tbsp butter with 6 tbsp flour, whisk in 4 cups stock, then the skimmed drippings."
+    ],
+    "people": [
+      "Jesse"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Jesse",
+      "lastName": "Stamm",
+      "side": "Stamm"
+    }
+  },
+  {
+    "id": "jesses-thanksgiving-corn-casserole",
+    "title": "Jesse's Thanksgiving Corn Casserole",
+    "collection": "family",
+    "source": null,
+    "yield": "One 9x13 dish, serves 14–16",
+    "yieldNum": 15,
+    "yieldUnit": "servings",
+    "prep": "15 min",
+    "cook": "55–70 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Sides"
+    ],
+    "main": [
+      "Cheese"
+    ],
+    "season": [
+      "Thanksgiving",
+      "Christmas"
+    ],
+    "method": [
+      "Make-ahead"
+    ],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "2",
+        "u": "boxes",
+        "n": "Jiffy corn muffin mix (8.5 oz each)"
+      },
+      {
+        "q": "2",
+        "u": "packages",
+        "n": "Boursin garlic and fine herbs cheese (5.3 oz each), room temperature"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "salted butter (2 sticks), melted and cooled"
+      },
+      {
+        "q": "2/3",
+        "u": "cup",
+        "n": "sour cream, room temperature"
+      },
+      {
+        "q": "4",
+        "u": null,
+        "n": "large eggs, room temperature"
+      },
+      {
+        "q": "2",
+        "u": "cans",
+        "n": "whole-kernel corn (15 oz each), drained"
+      },
+      {
+        "q": "2",
+        "u": "cans",
+        "n": "creamed corn (15 oz each)"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Shredded cheddar for the top, optional (about 1/2 cup)"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 350°F and grease a 9x13 baking dish.",
+      "Stir the Boursin into the cooled melted butter until smooth.",
+      "Whisk in the drained corn, creamed corn, sour cream and eggs.",
+      "Fold in the muffin mix just until combined. Overmixing makes it dry.",
+      "Pour into the dish and bake 55–70 minutes, until golden and a toothpick in the center comes out clean. If using cheddar, sprinkle it on for the last 5–10 minutes."
+    ],
+    "notes": [
+      "Make ahead: bake up to 2 days early, cool, cover tightly and refrigerate. To reheat, take it out 30–60 minutes early, drizzle 2–3 tbsp milk or cream over the top (or dot with butter), cover with foil and bake at 375°F for 25–30 minutes. Uncover the last 5 minutes for a golden top.",
+      "Adapted and doubled from Little Spice Jar's Even Better Jiffy Corn Casserole. Made for Thanksgiving 2026."
+    ],
+    "people": [
+      "Jesse"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Jesse",
+      "lastName": "Stamm",
+      "side": "Stamm"
+    }
+  },
+  {
+    "id": "jesses-roasted-brussels-sprouts-crispy-bacon",
+    "title": "Jesse's Roasted Brussels Sprouts with Crispy Bacon",
+    "collection": "family",
+    "source": null,
+    "yield": "Serves 10–12",
+    "yieldNum": 11,
+    "yieldUnit": "servings",
+    "prep": "20 min",
+    "cook": "20–25 min",
+    "total": null,
+    "oven": "425°F",
+    "course": [
+      "Sides"
+    ],
+    "main": [
+      "Pork"
+    ],
+    "season": [
+      "Thanksgiving",
+      "Christmas"
+    ],
+    "method": [
+      "Make-ahead"
+    ],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "3",
+        "u": "lb",
+        "n": "Brussels sprouts, trimmed and halved (quarter big ones)",
+        "s": "Sprouts"
+      },
+      {
+        "q": "1",
+        "u": "lb",
+        "n": "thick-cut bacon, cut into 1/2-inch pieces",
+        "s": "Sprouts"
+      },
+      {
+        "q": "3",
+        "u": "tbsp",
+        "n": "bacon fat (from cooking the bacon) or olive oil",
+        "s": "Sprouts"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "kosher salt",
+        "s": "Sprouts"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "black pepper",
+        "s": "Sprouts"
+      },
+      {
+        "q": "1/3",
+        "u": "cup",
+        "n": "apple cider vinegar",
+        "s": "Glaze"
+      },
+      {
+        "q": "3",
+        "u": "tbsp",
+        "n": "honey (or maple syrup)",
+        "s": "Glaze"
+      },
+      {
+        "q": "1",
+        "u": "tbsp",
+        "n": "Dijon mustard",
+        "s": "Glaze"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "soy sauce, optional",
+        "s": "Glaze"
+      },
+      {
+        "q": "1",
+        "u": "tbsp",
+        "n": "butter",
+        "s": "Glaze"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Pinch of red pepper flakes, optional",
+        "s": "Glaze"
+      }
+    ],
+    "steps": [
+      "Glaze (up to 2 days ahead): simmer the vinegar and honey 5–7 minutes until reduced to about 1/4 cup and syrupy. Whisk in the Dijon, soy sauce, butter and pepper flakes.",
+      "Prep (up to 2 days ahead): trim and halve the sprouts, dry well, and refrigerate in a bag.",
+      "Put the bacon in a cold skillet and cook over medium, stirring now and then, 10–12 minutes until fully crisp. Drain on paper towels and save the fat.",
+      "Heat the oven to 425°F. Toss the sprouts with 3 tbsp bacon fat, the salt and pepper. Spread on two sheet pans, cut side down, not crowded.",
+      "Roast 20–25 minutes, swapping the pans halfway, until the edges are deep brown.",
+      "Warm the glaze, toss the hot sprouts in it, and pile on a platter. Scatter the bacon on top right before serving."
+    ],
+    "notes": [
+      "Don't toss the bacon in with the glaze, or it softens. Keep it on top.",
+      "For extra-crisp bacon, start it in just enough water to barely cover, simmer the water off over medium-high, then let it fry in its own fat.",
+      "On a holiday, roast these right after the turkey comes out, while the oven is still at 425°F. Made for Thanksgiving 2026."
+    ],
+    "people": [
+      "Jesse"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Jesse",
+      "lastName": "Stamm",
+      "side": "Stamm"
+    }
+  },
+  {
     "id": "jesses-hearty-salsa",
     "title": "Jesse's Hearty Salsa",
     "collection": "family",
