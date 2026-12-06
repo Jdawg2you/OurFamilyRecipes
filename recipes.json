@@ -16497,5 +16497,110 @@
       "High altitude (3500–6500 ft): Bake 10–12 minutes.",
       "For nut lovers, stir in 2 cups coarsely chopped nuts with the chocolate chips."
     ]
+  },
+  {
+    "id": "miracle-pumpkin-cake",
+    "title": "Miracle Pumpkin Cake",
+    "collection": "collected",
+    "source": "Allrecipes (via Clove) — Sweet Potato Cream Cheese Cake",
+    "yield": "12 servings",
+    "yieldNum": 12,
+    "yieldUnit": "servings",
+    "prep": "20 min",
+    "cook": "30–35 min",
+    "total": "about 55 min plus cooling",
+    "oven": "350°F",
+    "course": [
+      "Cakes & Pies"
+    ],
+    "main": [
+      "Cream Cheese"
+    ],
+    "season": [
+      "Fall",
+      "Thanksgiving"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": null,
+        "u": "",
+        "n": "baking spray",
+        "s": "Cake"
+      },
+      {
+        "q": "1",
+        "u": "can (15 oz)",
+        "n": "pumpkin purée (not pie filling)",
+        "s": "Cake"
+      },
+      {
+        "q": "1",
+        "u": "box (13.25 oz)",
+        "n": "butter yellow cake mix",
+        "s": "Cake"
+      },
+      {
+        "q": "2",
+        "u": "large",
+        "n": "eggs",
+        "s": "Cake"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "butter, melted",
+        "s": "Cake"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla extract",
+        "s": "Cake"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "ground cinnamon",
+        "s": "Cake"
+      },
+      {
+        "q": "3 1/2",
+        "u": "cups",
+        "n": "powdered sugar",
+        "s": "Cream Cheese Layer"
+      },
+      {
+        "q": "8",
+        "u": "oz",
+        "n": "cream cheese, softened",
+        "s": "Cream Cheese Layer"
+      },
+      {
+        "q": "2",
+        "u": "large",
+        "n": "eggs",
+        "s": "Cream Cheese Layer"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "vanilla extract",
+        "s": "Cream Cheese Layer"
+      }
+    ],
+    "steps": [
+      "Preheat oven to 350°F. Line a 9x13 pan with parchment, leaving a little overhang on the sides for lifting the cake out, and spray the parchment with baking spray.",
+      "In a large bowl, beat the pumpkin purée, cake mix, 2 eggs, melted butter, 1 tsp vanilla, and cinnamon until well combined. Spread the batter evenly in the pan.",
+      "In a separate bowl, mix the powdered sugar, cream cheese, remaining 2 eggs, and remaining 1/2 tsp vanilla until smooth. Pour it evenly over the batter.",
+      "Bake 30–35 minutes, until the edges are set and just starting to pull away from the pan and the center still has a slight jiggle.",
+      "Let the cake cool completely in the pan so the layers set, then lift it out and cut into squares."
+    ],
+    "notes": [
+      "Tried and true — a family favorite.",
+      "The original recipe uses a 15-oz can of cut sweet potatoes in syrup, drained and beaten smooth. We make it with pumpkin purée.",
+      "Don't overbake — it firms up as it cools."
+    ]
   }
 ]
