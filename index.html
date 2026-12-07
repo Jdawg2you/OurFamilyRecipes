@@ -367,7 +367,7 @@ function el(tag,cls,txt){var e=document.createElement(tag); if(cls)e.className=c
 
 /* ---------- tried & true helpers ---------- */
 function ttCount(r){ return TT_COUNTS[r.id]||0; }
-function isTT(r){ return r.collection==="family" || ttCount(r)>0; }
+function isTT(r){ return r.collection==="family" || r.tt===true || ttCount(r)>0; }
 function ribbon(){
   var ns="http://www.w3.org/2000/svg";
   var svg=document.createElementNS(ns,"svg");
@@ -385,7 +385,7 @@ function ttBadge(r){
   b.appendChild(document.createTextNode("Tried & True"));
   var n=ttCount(r);
   if(n) b.appendChild(el("span","c","· "+n));
-  b.setAttribute("title", n ? ("Made "+n+" time"+(n>1?"s":"")+" by the family") : "Family recipe");
+  b.setAttribute("title", n ? ("Made "+n+" time"+(n>1?"s":"")+" by the family") : (r.collection==="family" ? "Family recipe" : "Tried & True, from Nonna's binder"));
   return b;
 }
 function loadCounts(){
@@ -408,6 +408,8 @@ function searchHit(r,q){
   if(!q) return {ok:true,ing:null};
   var t=q.toLowerCase();
   if(r.title.toLowerCase().indexOf(t)>-1) return {ok:true,ing:null};
+  var aka=r.aka||[];
+  for(var a=0;a<aka.length;a++){ if(aka[a].toLowerCase().indexOf(t)>-1) return {ok:true,ing:null}; }
   var ppl=r.people||[];
   for(var k=0;k<ppl.length;k++){ if(ppl[k].toLowerCase().indexOf(t)>-1) return {ok:true,ing:null}; }
   for(var i=0;i<r.ingredients.length;i++){
@@ -555,7 +557,7 @@ function card(r){
     b.classList.add("has-rib");
     var rb=el("span","rc-rib"); rb.appendChild(ribbon());
     var cn=ttCount(r); if(cn) rb.appendChild(el("span","n","\u00d7"+cn));
-    b.setAttribute("title", cn ? ("Tried & True \u00b7 made "+cn+" time"+(cn>1?"s":"")+" by the family") : "Tried & True \u00b7 family recipe");
+    b.setAttribute("title", cn ? ("Tried & True \u00b7 made "+cn+" time"+(cn>1?"s":"")+" by the family") : (r.collection==="family" ? "Tried & True \u00b7 family recipe" : "Tried & True \u00b7 from Nonna's binder"));
     b.appendChild(rb);
   }
   if(r.people&&r.people.length) b.appendChild(el("div","who",r.people.join(" \u00b7 ")));
@@ -851,6 +853,7 @@ function ttSubText(r,n){
   var t=n+" time"+(n===1?"":"s");
   if(r.collection==="family") return n ? ("A family recipe, made "+t+" by the family here.")
     : "A family recipe, so it’s tried and true already. Made it lately? Add your name.";
+  if(r.tt && !n) return "Tried and true from Nonna’s binder. Made it lately? Add your name.";
   return n ? ("Made "+t+" by the family. Made it too? Add your name.")
     : "Nobody has marked this one yet. Make it, love it, and give it the blue ribbon.";
 }

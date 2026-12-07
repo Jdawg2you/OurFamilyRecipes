@@ -7431,8 +7431,17 @@
       "Bake at 325°F until bubbly and browned on top, about 30 minutes. Serve with crackers."
     ],
     "notes": [
-      "Distinct from Mama's Crab Dip — that one is a microwave dip with powdered sugar; this one bakes."
-    ]
+      "Distinct from Mama's Crab Dip — that one is a microwave dip with powdered sugar; this one bakes.",
+      "Kim's card in Nonna's binder is a double batch: 1 lb crabmeat, 16 oz cream cheese, 8 oz sour cream, 4 Tbsp mayonnaise, 1 tsp lemon juice, ½ tsp dry mustard, a dash of garlic salt and ⅔ cup sharp cheese; fold in the crab, sprinkle cheese on top and bake at 350°F about 45 minutes, until firm."
+    ],
+    "people": [
+      "Kim"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Kim",
+      "side": "A family friend, from Nonna's binder"
+    }
   },
   {
     "id": "meatballs",
@@ -8481,7 +8490,9 @@
       "Roll into 1-inch balls, coat with white sugar, then press onto a cookie sheet with a fork in a crisscross pattern.",
       "Bake 10–12 minutes, or until lightly brown on the edges."
     ],
-    "notes": [],
+    "notes": [
+      "Nonna's card also has a double batch: 7 cups flour, 2 tsp baking powder, 3 tsp baking soda, 2 tsp salt, 2 cups (4 sticks) butter, 2 cups peanut butter, 2 cups white sugar, 2 cups brown sugar, 4 eggs."
+    ],
     "people": [
       "Nonna (Connie)"
     ]
@@ -16602,5 +16613,6159 @@
       "The original recipe uses a 15-oz can of cut sweet potatoes in syrup, drained and beaten smooth. We make it with pumpkin purée.",
       "Don't overbake — it firms up as it cools."
     ]
+  },
+  {
+    "id": "grans-crab-soup",
+    "title": "Gran's Crab Soup",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "about 3½ hr",
+    "total": null,
+    "oven": null,
+    "course": [
+      "Soups & Stews"
+    ],
+    "main": [
+      "Seafood"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": null,
+        "n": "ham hock"
+      },
+      {
+        "q": "3",
+        "u": "large cans",
+        "n": "whole tomatoes"
+      },
+      {
+        "q": "3",
+        "u": "boxes",
+        "n": "frozen mixed vegetables (green beans, carrots, corn)"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Celery and onions, chopped"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Fresh string beans"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Crabs, steamed and picked"
+      },
+      {
+        "q": "1–2",
+        "u": "lb",
+        "n": "crab claw meat"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Potatoes, diced"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "Season-All seasoned salt"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "Accent"
+      },
+      {
+        "q": "1–2",
+        "u": "Tbsp",
+        "n": "Seafood Magic seasoning blend"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Pepper, salt and Old Bay, to taste"
+      }
+    ],
+    "steps": [
+      "Start a large pot of soup with the ham hock in water. After 1 hour, remove the ham hock, pull the ham off the bone and return the meat to the pot.",
+      "Add the tomatoes, mixed vegetables, celery, onions and string beans, then the Season-All, Accent and Seafood Magic. Season with pepper, salt and Old Bay to taste.",
+      "Pick the crabs and add the meat along with the crab mustard and the claw meat.",
+      "Simmer 1 to 1½ hours.",
+      "Then add the potatoes and cook 1 hour more."
+    ],
+    "notes": [
+      "Added: the card gives no water amount and no number of potatoes; fill the pot to make a large batch and use 3–4 potatoes."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-shrimp-creole",
+    "title": "Gran's Shrimp Creole",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "about 40 min",
+    "total": null,
+    "oven": null,
+    "course": [
+      "Main Dishes"
+    ],
+    "main": [
+      "Seafood"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "1 1/2",
+        "u": "lbs",
+        "n": "shrimp"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "butter"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "onion, chopped"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "celery, chopped"
+      },
+      {
+        "q": "1/4",
+        "u": "cup",
+        "n": "green pepper, chopped"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "garlic cloves, minced"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "flour, mixed with water"
+      },
+      {
+        "q": "1 1/4",
+        "u": "cups",
+        "n": "diced tomatoes"
+      },
+      {
+        "q": "3",
+        "u": "Tbsp",
+        "n": "parsley or cilantro"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1–3",
+        "u": null,
+        "n": "bay leaves"
+      }
+    ],
+    "steps": [
+      "Peel the shrimp and boil until pink. Keep them in the water.",
+      "Sauté the butter, onions, celery, green pepper and garlic until translucent.",
+      "Mix the flour with a little water and add it to the vegetables to make a roux.",
+      "Add the tomatoes, parsley or cilantro, salt and bay leaves. Cook 15 minutes.",
+      "Add the shrimp and cook 15 minutes more."
+    ],
+    "notes": [
+      "Typed in the binder as \"Shrimp Creole – Mom's Recipe.\""
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-crab-cakes",
+    "title": "Gran's Crab Cakes",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": null,
+    "total": null,
+    "oven": null,
+    "course": [
+      "Main Dishes"
+    ],
+    "main": [
+      "Seafood"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "lb",
+        "n": "clean lump crabmeat"
+      },
+      {
+        "q": "9",
+        "u": null,
+        "n": "saltine crackers, crushed"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "Worcestershire sauce"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "Old Bay"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Parsley"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Accent"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "mayonnaise"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "dry mustard"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Salt and pepper"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Butter, for brushing"
+      }
+    ],
+    "steps": [
+      "Pick over the crabmeat. Mix with the crushed saltines, Worcestershire, Old Bay, parsley and Accent.",
+      "Beat together the mayonnaise, egg and mustard, then gently fold into the crab. Season with salt and pepper.",
+      "Shape into cakes. Bake or broil, brushing with butter, or fry until golden."
+    ],
+    "notes": [
+      "Gran's typed card calls for 2 heaping tablespoons of mayonnaise and 1 tsp mustard; her handwritten edits change them to ½ cup mayo and ½ tsp dry mustard, add saltines and Accent, and cross out the lemon juice. This version follows the edits.",
+      "Typed in the binder as \"Crab Cakes – Mom Anello/Zielski.\""
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-stuffed-peppers",
+    "title": "Gran's Stuffed Peppers",
+    "collection": "family",
+    "source": null,
+    "yield": "4 peppers",
+    "yieldNum": 4,
+    "yieldUnit": "peppers",
+    "prep": null,
+    "cook": "45 min",
+    "total": null,
+    "oven": "375°F",
+    "course": [
+      "Main Dishes"
+    ],
+    "main": [
+      "Beef",
+      "Rice"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "4",
+        "u": null,
+        "n": "large green peppers"
+      },
+      {
+        "q": "1",
+        "u": "lb",
+        "n": "lean ground beef"
+      },
+      {
+        "q": "3",
+        "u": "cans (4 oz each)",
+        "n": "tomato sauce"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "uncooked rice"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "pepper"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "sugar, for the sauce"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Dash of pepper, for the sauce"
+      }
+    ],
+    "steps": [
+      "Clean the peppers by cutting off the tops and removing the seeds. Cook peppers and tops 5 minutes in boiling water. Drain well.",
+      "Brown the beef and drain off the fat. Cook the rice as directed.",
+      "In a large bowl, combine all the ingredients except the peppers. Save some tomato sauce to pour over the stuffed peppers.",
+      "Stuff the peppers and place in a baking dish. Arrange any extra stuffing around the peppers.",
+      "To take the bite out of the tomato sauce, stir 1 tsp sugar and a dash of pepper into the saved sauce. Pour over the top.",
+      "Bake at 375°F for 45 minutes."
+    ],
+    "notes": [],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-shrimp-chow-mein",
+    "title": "Gran's Shrimp Chow Mein",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": null,
+    "total": null,
+    "oven": null,
+    "course": [
+      "Main Dishes"
+    ],
+    "main": [
+      "Seafood"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "celery, sliced"
+      },
+      {
+        "q": "1/4",
+        "u": "lb",
+        "n": "bean sprouts (about 2 handfuls), washed"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "large onions, sliced"
+      },
+      {
+        "q": "1",
+        "u": "can",
+        "n": "water chestnuts, drained"
+      },
+      {
+        "q": "1",
+        "u": "lb",
+        "n": "shrimp, cleaned, peeled and cut up"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Butter, for sautéing"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "chicken broth (Knorr or Swanson)"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "cornstarch",
+        "s": "Sauce (makes about 1 cup)"
+      },
+      {
+        "q": "1/4",
+        "u": "cup",
+        "n": "soy sauce",
+        "s": "Sauce (makes about 1 cup)"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "sugar",
+        "s": "Sauce (makes about 1 cup)"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Water to make 1 cup",
+        "s": "Sauce (makes about 1 cup)"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Salt, pepper and garlic powder",
+        "s": "Sauce (makes about 1 cup)"
+      }
+    ],
+    "steps": [
+      "Sauté the celery, onions, bean sprouts and water chestnuts in butter.",
+      "Add the chicken broth.",
+      "Sauté the shrimp 3–4 minutes.",
+      "Make 1 cup of sauce: stir together the cornstarch, soy sauce, sugar, salt, pepper and garlic powder with enough water to make 1 cup. Add to the pan and stir until thickened.",
+      "Combine the shrimp with the vegetables. Serve over rice or crispy chow mein noodles."
+    ],
+    "notes": [
+      "Estimate: the card gives no amount for the shrimp, broth, cornstarch or soy sauce; 1 lb shrimp, 2 cups broth, 2 Tbsp cornstarch and ¼ cup soy sauce are standard.",
+      "Added: Gran's card is marked page 1 and page 2 wasn't found, so the last step (combining and serving) is filled in."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-italian-sauce",
+    "title": "Gran's Italian Sauce",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "2½ hr",
+    "total": null,
+    "oven": null,
+    "course": [
+      "Sauces & Marinades"
+    ],
+    "main": [
+      "Pasta"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "1/4",
+        "u": "cup",
+        "n": "olive oil"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "garlic cloves"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "medium onion"
+      },
+      {
+        "q": "1",
+        "u": "large can",
+        "n": "peeled tomatoes, chopped fine"
+      },
+      {
+        "q": "2",
+        "u": "cans (12 oz)",
+        "n": "tomato paste"
+      },
+      {
+        "q": "6",
+        "u": "cans",
+        "n": "water (3 cans of water per can of paste)"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Salt and pepper"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Fresh basil leaves, chopped (or 1 tsp dried basil), more if needed"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "oregano"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Sugar, to taste"
+      }
+    ],
+    "steps": [
+      "Sauté the garlic and onion in the olive oil.",
+      "Add the chopped tomatoes to the oil and simmer.",
+      "Add the tomato paste and water.",
+      "Add salt, pepper, basil, oregano and sugar to taste.",
+      "Cook 2½ hours over a low flame."
+    ],
+    "notes": [
+      "Typed in the binder as \"Italian Sauce – Mom's Recipe.\" See also Nonna's Sauce."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "nonnas-split-pea-soup",
+    "title": "Nonna's Split Pea Soup",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "2 hr 45 min stovetop, or 4–10 hr slow cooker",
+    "total": null,
+    "oven": null,
+    "course": [
+      "Soups & Stews"
+    ],
+    "main": [
+      "Pork"
+    ],
+    "season": [
+      "Winter"
+    ],
+    "method": [
+      "Slow cooker"
+    ],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "lb",
+        "n": "dry green split peas",
+        "s": "Stovetop"
+      },
+      {
+        "q": "2",
+        "u": "qts",
+        "n": "water",
+        "s": "Stovetop"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "ham bone",
+        "s": "Stovetop"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "chopped onion",
+        "s": "Stovetop"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "garlic powder",
+        "s": "Stovetop"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "dried marjoram, crushed",
+        "s": "Stovetop"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "dried thyme, crushed",
+        "s": "Stovetop"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Dash of pepper",
+        "s": "Stovetop"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "chopped celery",
+        "s": "Stovetop"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "carrots",
+        "s": "Stovetop"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt, or to taste",
+        "s": "Stovetop"
+      },
+      {
+        "q": "1",
+        "u": "package (16 oz)",
+        "n": "dried green split peas, rinsed",
+        "s": "Slow cooker"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "ham bone with ham",
+        "s": "Slow cooker"
+      },
+      {
+        "q": "3",
+        "u": null,
+        "n": "carrots, peeled and sliced",
+        "s": "Slow cooker"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "chopped onion",
+        "s": "Slow cooker"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "celery ribs plus leaves, chopped",
+        "s": "Slow cooker"
+      },
+      {
+        "q": "1–2",
+        "u": null,
+        "n": "garlic cloves, minced",
+        "s": "Slow cooker"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "bay leaf",
+        "s": "Slow cooker"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "dried parsley",
+        "s": "Slow cooker"
+      },
+      {
+        "q": "1",
+        "u": "Tbsp",
+        "n": "seasoned salt",
+        "s": "Slow cooker"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "pepper",
+        "s": "Slow cooker"
+      },
+      {
+        "q": "1 1/2",
+        "u": "qts",
+        "n": "hot water",
+        "s": "Slow cooker"
+      }
+    ],
+    "steps": [
+      "Stovetop: In a large saucepan, cover the dried peas with the 2 quarts of water. Bring to a gentle boil, then set aside to soak 1 hour.",
+      "Add the ham bone, onion, garlic powder, marjoram, thyme and pepper. Bring to a boil, cover, reduce the heat and simmer 2 hours, stirring occasionally.",
+      "Remove the meat from the bone, dice it and return it to the pot. Add the celery and carrots and simmer slowly 45 minutes. Salt to taste.",
+      "Slow cooker: Layer the ingredients in the pot in the order listed. Do not stir.",
+      "Cook 4–5 hours on high or 8–10 hours on low.",
+      "Remove the bone and bay leaf. Mash the peas to thicken. Freezes well."
+    ],
+    "notes": [
+      "Two versions from Nonna's binder: the stovetop one and a slow-cooker one."
+    ],
+    "people": [
+      "Nonna (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Nonna (Connie)",
+      "side": "Jesse's mother"
+    }
+  },
+  {
+    "id": "chicken-cacci-connie",
+    "title": "Chicken Cacci-Connie",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "about 1 hr",
+    "total": null,
+    "oven": null,
+    "course": [
+      "Main Dishes"
+    ],
+    "main": [
+      "Chicken"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "6",
+        "u": null,
+        "n": "pieces chicken"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "large onion, sliced"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "large green bell pepper, sliced"
+      },
+      {
+        "q": "1",
+        "u": "small can",
+        "n": "sliced mushrooms, drained"
+      },
+      {
+        "q": "1",
+        "u": "can",
+        "n": "diced tomatoes with Italian seasoning, undrained"
+      },
+      {
+        "q": "15",
+        "u": "oz",
+        "n": "tomato sauce"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Salt and pepper, to taste"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Oregano, to taste"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Basil, to taste"
+      }
+    ],
+    "steps": [
+      "Season the chicken with salt and pepper and brown it on all sides in a large deep skillet or Dutch oven with a little oil. Set aside.",
+      "In the same pan, cook the onion and green pepper until softened.",
+      "Add the mushrooms, diced tomatoes, tomato sauce, oregano and basil. Return the chicken to the pan.",
+      "Cover and simmer about 45 minutes, until the chicken is cooked through and tender. Serve over pasta or rice."
+    ],
+    "notes": [
+      "Added: Nonna's printout lists only the ingredients, so the steps are a standard cacciatore method."
+    ],
+    "people": [
+      "Nonna (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Nonna (Connie)",
+      "side": "Jesse's mother"
+    }
+  },
+  {
+    "id": "grans-pound-cake",
+    "title": "Gran's Pound Cake",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "1½ hr",
+    "total": null,
+    "oven": "325°F",
+    "course": [
+      "Cakes & Pies"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "3",
+        "u": "cups",
+        "n": "sugar"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "Crisco"
+      },
+      {
+        "q": "2",
+        "u": "sticks",
+        "n": "butter"
+      },
+      {
+        "q": "5",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "3",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "1",
+        "u": "small can",
+        "n": "evaporated milk plus water to make 1 cup"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "vanilla (or 1 tsp vanilla and 1 tsp butternut flavoring)"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt"
+      }
+    ],
+    "steps": [
+      "Cream the sugar, Crisco and butter. Beat in the eggs one at a time.",
+      "Add the flour alternately with the milk, then the vanilla and salt.",
+      "Pour into a greased and floured tube pan.",
+      "Bake at 325°F for 1½ hours. Test with a knife."
+    ],
+    "notes": [
+      "Estimate: Gran's card has no flour line; 3 cups is standard for a pound cake this size.",
+      "Added: the mixing steps and the tube pan aren't on the card."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-1-2-3-4-cake",
+    "title": "Gran's 1, 2, 3, 4 Cake",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "1½ hr",
+    "total": null,
+    "oven": "325°F",
+    "course": [
+      "Cakes & Pies"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "Crisco"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "sugar"
+      },
+      {
+        "q": "4",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "2 2/3",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "1 3/4",
+        "u": "tsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "milk"
+      },
+      {
+        "q": "1 1/2",
+        "u": "tsp",
+        "n": "vanilla"
+      }
+    ],
+    "steps": [
+      "Cream the Crisco and sugar. Beat in the eggs one at a time.",
+      "Mix the flour, baking powder and salt. Add alternately with the milk, then the vanilla.",
+      "Divide between two greased pans of the same size.",
+      "Bake at 325°F for 1½ hours. Test with a knife."
+    ],
+    "notes": [
+      "Added: the mixing steps aren't on the card."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-applesauce-cake",
+    "title": "Gran's Applesauce Cake",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "40–45 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cakes & Pies"
+    ],
+    "main": [
+      "Fruit"
+    ],
+    "season": [
+      "Fall"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "granulated sugar"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "butter"
+      },
+      {
+        "q": "1",
+        "u": "lb",
+        "n": "applesauce"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "cinnamon"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "nutmeg"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "allspice"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "raisins"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "nuts"
+      }
+    ],
+    "steps": [
+      "Cream the sugar and butter. Stir in the applesauce.",
+      "Mix the flour, salt, spices and baking soda and stir into the applesauce mixture.",
+      "Fold in the raisins and nuts. Pour into a greased 9x13-inch pan (or a loaf or tube pan).",
+      "Bake at 350°F for 40–45 minutes, until a toothpick comes out clean."
+    ],
+    "notes": [
+      "Added: Gran's card lists only the ingredients, so the pan, temperature, time and steps are standard ones."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-hot-milk-cake",
+    "title": "Gran's Hot Milk Cake",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "30–35 min",
+    "total": null,
+    "oven": "375°F",
+    "course": [
+      "Cakes & Pies"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "4",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "sugar"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1/2",
+        "u": "stick",
+        "n": "butter"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "milk"
+      }
+    ],
+    "steps": [
+      "Beat the eggs, sugar and vanilla.",
+      "Mix the flour, baking powder and salt and stir in.",
+      "Melt the butter in the hot milk. Let it cool slightly, then add the milk and butter to the batter.",
+      "Pour into a greased 9x13-inch pan. Bake at 375°F for 30–35 minutes."
+    ],
+    "notes": [
+      "Added: the pan size isn't on the card."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-mayonnaise-cake",
+    "title": "Gran's Mayonnaise Cake",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "30–35 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cakes & Pies"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "1 1/2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1 1/2",
+        "u": "tsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "sugar"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "water"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "mayonnaise"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "cocoa"
+      }
+    ],
+    "steps": [
+      "Cream together the sugar, water, mayonnaise, vanilla and cocoa.",
+      "Mix the flour, baking soda and baking powder and stir in until smooth.",
+      "Pour into a greased 9x13-inch pan (or two 8-inch rounds).",
+      "Bake at 350°F for 30–35 minutes, until a toothpick comes out clean."
+    ],
+    "notes": [
+      "Added: the card gives 350° but no pan or bake time."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-7-up-cake",
+    "title": "Gran's 7 Up Cake",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "1¼ hr",
+    "total": null,
+    "oven": "325°F",
+    "course": [
+      "Cakes & Pies"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "3",
+        "u": "sticks",
+        "n": "margarine"
+      },
+      {
+        "q": "3",
+        "u": "cups",
+        "n": "sugar"
+      },
+      {
+        "q": "5",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "3",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "7 Up, at room temperature"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "lemon flavoring"
+      }
+    ],
+    "steps": [
+      "Cream the sugar and margarine. Add the eggs one at a time.",
+      "Add the flour, 7 Up and lemon flavoring. Beat well.",
+      "Pour into a greased and floured tube or bundt pan.",
+      "Bake at 325°F for 1¼ hours."
+    ],
+    "notes": [
+      "Added: the pan isn't on the card."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-moist-vanilla-pound-cake",
+    "title": "Gran's Moist Vanilla Pound Cake",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "40–50 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cakes & Pies"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "package",
+        "n": "Duncan Hines white cake mix"
+      },
+      {
+        "q": "1",
+        "u": "package (4-serving)",
+        "n": "French vanilla instant pudding"
+      },
+      {
+        "q": "1/4",
+        "u": "cup",
+        "n": "oil (Puritan)"
+      },
+      {
+        "q": "1 1/2",
+        "u": "cups",
+        "n": "water"
+      },
+      {
+        "q": "3",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "powdered sugar",
+        "s": "Glaze"
+      },
+      {
+        "q": "1",
+        "u": "Tbsp",
+        "n": "vanilla",
+        "s": "Glaze"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Water to make 1/4 cup liquid total",
+        "s": "Glaze"
+      }
+    ],
+    "steps": [
+      "Place the cake mix, pudding, oil, water, eggs and vanilla in a mixing bowl. Beat at medium speed 2 minutes.",
+      "Bake in a greased 10-inch tube or bundt pan at 350°F for 40–50 minutes. Test.",
+      "Let the cake stay in the bundt pan 20 minutes before removing and glazing.",
+      "While still hot, glaze: mix the powdered sugar with the vanilla and enough water to make ¼ cup of liquid. Spoon over the cake and brush on the sides with a pastry brush."
+    ],
+    "notes": [
+      "Added: 350°F (the card gives no temperature; it's the cake-mix standard)."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-rocky-road-cake",
+    "title": "Gran's Rocky Road Cake",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "50–60 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cakes & Pies"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "package",
+        "n": "Duncan Hines Deep Chocolate cake mix"
+      },
+      {
+        "q": "1",
+        "u": "package (4-serving)",
+        "n": "chocolate instant pudding"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "oil (Puritan)"
+      },
+      {
+        "q": "1 1/4",
+        "u": "cups",
+        "n": "water"
+      },
+      {
+        "q": "4",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "chopped walnuts"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "miniature marshmallows"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "chocolate chips"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Powdered sugar, for dusting"
+      }
+    ],
+    "steps": [
+      "Place the cake mix, pudding, oil, water and eggs in a mixing bowl. Mix at medium speed 2 minutes.",
+      "Fold in the walnuts, marshmallows and chocolate chips.",
+      "Bake in a greased 10-inch tube or bundt pan at 350°F for 50–60 minutes. Test.",
+      "Let the cake stay in the bundt pan 25 minutes on a rack before removing.",
+      "When cool, sift powdered sugar over the top."
+    ],
+    "notes": [
+      "Added: 350°F (the card gives no temperature). The card says \"over,\" but the back wasn't photographed."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-basic-pie-crust",
+    "title": "Gran's Basic Pie Crust",
+    "collection": "family",
+    "source": null,
+    "yield": "1 single crust",
+    "yieldNum": 1,
+    "yieldUnit": "single crust",
+    "prep": null,
+    "cook": null,
+    "total": null,
+    "oven": null,
+    "course": [
+      "Cakes & Pies"
+    ],
+    "main": [
+      "Flour & Yeast"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "all-purpose flour"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "Crisco (regular)"
+      },
+      {
+        "q": "1/4",
+        "u": "cup",
+        "n": "ice water (use ice cubes to chill the water)"
+      }
+    ],
+    "steps": [
+      "Mix the flour and salt.",
+      "Cut in the shortening with your hand until crumbly.",
+      "Add the water 1 Tbsp at a time, mixing with a fork, until the dough comes together.",
+      "Shape into a round, wrap in plastic and chill. Roll out."
+    ],
+    "notes": [
+      "Makes one single crust. Double it for a two-crust pie."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-apple-fritters",
+    "title": "Gran's Apple Fritters",
+    "collection": "family",
+    "source": null,
+    "yield": "10–12 fritters",
+    "yieldNum": 10,
+    "yieldUnit": "–12 fritters",
+    "prep": null,
+    "cook": null,
+    "total": null,
+    "oven": null,
+    "course": [
+      "Breakfast"
+    ],
+    "main": [
+      "Fruit"
+    ],
+    "season": [
+      "Fall"
+    ],
+    "method": [],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "flour"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "sugar"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg"
+      },
+      {
+        "q": "2/3",
+        "u": "cup",
+        "n": "milk"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "melted butter or margarine"
+      },
+      {
+        "q": "3–4",
+        "u": null,
+        "n": "apples"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Oil, for frying"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Powdered sugar, for coating"
+      }
+    ],
+    "steps": [
+      "Combine the dry ingredients. Add the milk, egg and melted butter.",
+      "Peel and core the apples. Cut them into chunks and add to the batter.",
+      "Drop batter-coated apples into oil at 350°F and fry until golden brown.",
+      "Drain and coat with powdered sugar."
+    ],
+    "notes": [],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "nonnas-pumpkin-pie",
+    "title": "Nonna's Pumpkin Pie",
+    "collection": "family",
+    "source": null,
+    "yield": "1 pie",
+    "yieldNum": 1,
+    "yieldUnit": "pie",
+    "prep": null,
+    "cook": "55–65 min",
+    "total": null,
+    "oven": "425°F, then 350°F",
+    "course": [
+      "Cakes & Pies"
+    ],
+    "main": [],
+    "season": [
+      "Thanksgiving",
+      "Fall"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "granulated sugar"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "ground cinnamon"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "ground ginger"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "ground cloves"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "pumpkin pie spice"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "nutmeg"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "large eggs"
+      },
+      {
+        "q": "1",
+        "u": "can (15 oz)",
+        "n": "100% pure pumpkin (Libby's)"
+      },
+      {
+        "q": "1",
+        "u": "can (12 fl oz)",
+        "n": "evaporated milk (Carnation)"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "unbaked 9-inch deep-dish pie shell"
+      }
+    ],
+    "steps": [
+      "Mix the sugar, salt and spices in a small bowl.",
+      "Beat the eggs in a large bowl. Stir in the pumpkin and the sugar-spice mixture. Gradually stir in the evaporated milk.",
+      "Pour into the pie shell.",
+      "Bake at 425°F for 15 minutes. Reduce to 350°F and bake 40–50 minutes more, until a knife inserted near the center comes out clean.",
+      "Cool on a wire rack 2 hours. Serve right away or refrigerate."
+    ],
+    "notes": [
+      "Libby's recipe with Nonna's additions: an extra ¼ tsp pumpkin pie spice and ¼ tsp nutmeg.",
+      "Nonna's handwritten page doubles it for 2 pies: 1½ cups sugar, 1 tsp salt, 2 tsp cinnamon, 1 tsp ginger, ½ tsp cloves, 4 eggs, one 29-oz can pumpkin and two 12-oz cans evaporated milk.",
+      "Don't freeze; the crust separates from the filling."
+    ],
+    "people": [
+      "Nonna (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Nonna (Connie)",
+      "side": "Jesse's mother"
+    }
+  },
+  {
+    "id": "nonnas-condensed-milk-pumpkin-pie",
+    "title": "Nonna's Pumpkin Pie (Sweetened Condensed Milk)",
+    "collection": "family",
+    "source": null,
+    "yield": "1 pie",
+    "yieldNum": 1,
+    "yieldUnit": "pie",
+    "prep": null,
+    "cook": "50–55 min",
+    "total": null,
+    "oven": "425°F, then 350°F",
+    "course": [
+      "Cakes & Pies"
+    ],
+    "main": [],
+    "season": [
+      "Thanksgiving",
+      "Fall"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "ground cinnamon"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "ground ginger"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "ground nutmeg"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "large eggs"
+      },
+      {
+        "q": "1",
+        "u": "can (15 oz)",
+        "n": "pumpkin"
+      },
+      {
+        "q": "1",
+        "u": "can (14 oz)",
+        "n": "Eagle sweetened condensed milk"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "unbaked 9-inch pie shell"
+      }
+    ],
+    "steps": [
+      "Preheat the oven to 425°F.",
+      "Beat the eggs. Stir in the pumpkin, condensed milk, salt and spices until smooth.",
+      "Pour into the pie shell. Bake 15 minutes.",
+      "Reduce to 350°F and bake 35–40 minutes more, until a knife inserted near the center comes out clean. Cool."
+    ],
+    "notes": [
+      "From the right-hand side of Nonna's handwritten pumpkin pie page. No sugar needed; the condensed milk sweetens it."
+    ],
+    "people": [
+      "Nonna (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Nonna (Connie)",
+      "side": "Jesse's mother"
+    }
+  },
+  {
+    "id": "grans-italian-cookies",
+    "title": "Gran's Italian Cookies",
+    "collection": "family",
+    "source": null,
+    "yield": "5 lbs of cookies",
+    "yieldNum": 5,
+    "yieldUnit": "lbs of cookies",
+    "prep": null,
+    "cook": "12–15 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Flour & Yeast"
+    ],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "10",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "1",
+        "u": "lb",
+        "n": "10X (powdered) sugar"
+      },
+      {
+        "q": "3",
+        "u": "Tbsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "2",
+        "u": "full cups",
+        "n": "butter Crisco"
+      },
+      {
+        "q": "6",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "milk"
+      },
+      {
+        "q": "3",
+        "u": "Tbsp",
+        "n": "vanilla"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Sesame seeds (optional)"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "egg whites",
+        "s": "Icing"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "10X (powdered) sugar",
+        "s": "Icing"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Vanilla",
+        "s": "Icing"
+      }
+    ],
+    "steps": [
+      "Mix the flour, 10X sugar and baking powder. Thoroughly work the butter Crisco into the dry ingredients.",
+      "Mix the eggs, milk and vanilla together.",
+      "Make a well in the dry ingredients, pour in the egg mixture and stir until mixed well. Then use your hands to mix.",
+      "Roll pieces of dough into ropes and tie into knots or shape into balls. Roll in sesame seeds if using. Place on greased cookie sheets.",
+      "Bake at 350°F for 12–15 minutes, until the bottoms are lightly golden.",
+      "Icing: beat 2 egg whites until stiff, then add 10X sugar and vanilla. Ice the cooled cookies."
+    ],
+    "notes": [
+      "Added: shaping and bake time aren't on the card; knots or balls at 12–15 minutes are standard for this cookie.",
+      "Gran's side note: 2 sticks butter plus 1 heaping cup butter Crisco can replace the 2 cups butter Crisco. She also noted sesame seeds.",
+      "Big-batch version from another card in the binder: 3 lb flour, 3 Tbsp baking powder, ¼ tsp salt, 9 eggs, 1½ lb 10X sugar, 1 cup milk, 3 Tbsp vanilla, 1 lb plus 1 cup Crisco."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-tuton",
+    "title": "Gran's Tuton (Chocolate Nut Balls)",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "12–15 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "3",
+        "u": "lbs",
+        "n": "flour"
+      },
+      {
+        "q": "1 1/4",
+        "u": "lbs",
+        "n": "10X (powdered) sugar"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "11",
+        "u": "tsp",
+        "n": "cocoa"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "cinnamon"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "ground cloves or allspice"
+      },
+      {
+        "q": "9",
+        "u": "tsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "1 1/4",
+        "u": "lbs",
+        "n": "Crisco"
+      },
+      {
+        "q": "9",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "warm milk"
+      },
+      {
+        "q": "3",
+        "u": "Tbsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "1/2",
+        "u": "lb",
+        "n": "crushed almonds"
+      }
+    ],
+    "steps": [
+      "Mix the dry ingredients. Work in the shortening.",
+      "Beat the milk, eggs and vanilla and add to the dry ingredients. Mix in the nuts.",
+      "Roll into walnut-size balls and place on greased cookie sheets.",
+      "Bake at 350°F for 12–15 minutes."
+    ],
+    "notes": [
+      "Added: rolling into balls (the card's title is \"Choc Nut Ball\").",
+      "The spices are optional. Gran's other card, \"Ta Tu Cookies – without spices,\" makes a bigger batch: 5 lb flour, 2 lb 10X sugar, 1 tsp salt, 6 Tbsp baking powder, 13 Tbsp cocoa, 2 lbs butter, ¾ lb toasted nuts, 1 cup milk, 1 dozen eggs, 3 Tbsp vanilla plus 1 Tbsp almond extract; 350°F for 15 minutes.",
+      "Card reads \"from the kitchen of Mom.\""
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-chewy-oatmeal-cookies",
+    "title": "Gran's Chewy Oatmeal Cookies",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "10–12 min",
+    "total": null,
+    "oven": "375°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1 1/4",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "butter"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "sugar"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "brown sugar"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "quick oats"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "coconut"
+      }
+    ],
+    "steps": [
+      "Grease a cookie sheet.",
+      "Mix the flour, salt, baking powder and baking soda.",
+      "Cream the butter, sugar and brown sugar. Add the eggs and vanilla and beat well.",
+      "Blend in the dry ingredients, then the oats and coconut.",
+      "Drop by teaspoonfuls and bake at 375°F for 10–12 minutes."
+    ],
+    "notes": [
+      "Added: bake time (the card gives only 375°).",
+      "Card reads \"from the kitchen of Mom.\""
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-oatmeal-raisin-coconut-cookies",
+    "title": "Gran's Oatmeal Cookies with Raisins, Nuts and Coconut",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "8–10 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "3",
+        "u": "cups",
+        "n": "brown sugar"
+      },
+      {
+        "q": "4",
+        "u": "sticks",
+        "n": "butter"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "2 1/2",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "5",
+        "u": "cups",
+        "n": "quick oats"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1 1/2",
+        "u": "cups",
+        "n": "nuts"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "raisins"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "coconut"
+      }
+    ],
+    "steps": [
+      "Cream the brown sugar and butter. Beat in the eggs and vanilla.",
+      "Mix the oats, flour, baking soda and salt and stir in.",
+      "Stir in the nuts, raisins and coconut.",
+      "Drop by spoonfuls onto cookie sheets. Bake at 350°F for 8–10 minutes."
+    ],
+    "notes": [
+      "Estimate: the big card lists no eggs; 2 eggs added (the half-size card uses 1).",
+      "Half batch, from the card titled \"Choc. Chip / Oatmeal\": 1½ cups brown sugar, 1 cup butter, 1 egg, 2½ cups quick oats, 1 cup flour, ½ tsp baking soda, ½ tsp salt, ¾ cup nuts, ½ cup raisins, ½ cup coconut."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-pizzelle",
+    "title": "Gran's Pizzelle",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": null,
+    "total": null,
+    "oven": null,
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "lb",
+        "n": "butter, melted"
+      },
+      {
+        "q": "3",
+        "u": "cups",
+        "n": "granulated sugar"
+      },
+      {
+        "q": "12",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "1",
+        "u": "oz (4 Tbsp)",
+        "n": "anise extract (or 4 tsp anise oil)"
+      },
+      {
+        "q": "6",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "8",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Pinch of salt"
+      },
+      {
+        "q": "8",
+        "u": "tsp",
+        "n": "baking powder"
+      }
+    ],
+    "steps": [
+      "Beat the eggs and sugar. Add the cooled melted butter, anise and vanilla.",
+      "Mix the flour, salt and baking powder and stir in to make a soft dough.",
+      "Heat a pizzelle iron. Drop about a tablespoon of batter in the center of each mold, close and bake until light golden, about 30–60 seconds.",
+      "Cool flat on a rack."
+    ],
+    "notes": [
+      "Added: Gran's card lists only the ingredients, so the steps are the standard pizzelle-iron method.",
+      "Gran's card says \"(Wonder)\" next to the flour, likely her brand note."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-coconut-cookies",
+    "title": "Gran's Coconut Cookies",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "10–12 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "margarine"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "brown sugar"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "granulated sugar"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "cream of tartar"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "almond extract"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "flaked coconut"
+      }
+    ],
+    "steps": [
+      "Cream the margarine and sugars. Beat in the egg and almond extract.",
+      "Mix the flour, salt, baking soda and cream of tartar and stir in. Stir in the coconut.",
+      "Roll into 1-inch balls and place on cookie sheets. Flatten slightly.",
+      "Bake at 350°F for 10–12 minutes, until the edges are golden."
+    ],
+    "notes": [
+      "Estimate: the card doesn't list coconut; 1 cup flaked coconut added.",
+      "Added: Gran's card lists only the ingredients, so the steps, temperature and time are standard."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-seeded-cookies",
+    "title": "Gran's Sesame Seed Cookies",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "20 min",
+    "total": null,
+    "oven": "375°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "4",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "sugar"
+      },
+      {
+        "q": "4",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "Mazola or Wesson oil"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "lemon extract"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Sesame seeds, for rolling"
+      }
+    ],
+    "steps": [
+      "Blend the flour, sugar, salt and baking powder. Add the eggs, oil and flavorings.",
+      "Mix well and knead.",
+      "Roll into finger shapes, then with damp hands roll them in the seeds.",
+      "Bake at 375°F for 20 minutes."
+    ],
+    "notes": [
+      "Gran's card just says \"seeds\"; sesame is the traditional choice for this Italian cookie."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-spritz",
+    "title": "Gran's Spritz",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "8–10 min",
+    "total": null,
+    "oven": "375°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "4",
+        "u": "sticks",
+        "n": "butter (2 cups), softened"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "almond extract"
+      },
+      {
+        "q": "5",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "2 1/2",
+        "u": "cups",
+        "n": "10X (powdered) sugar"
+      }
+    ],
+    "steps": [
+      "Cream the butter and sugar. Beat in the eggs, vanilla and almond extract.",
+      "Mix in the flour and salt.",
+      "Fill a cookie press and press shapes onto ungreased cookie sheets.",
+      "Bake at 375°F for 8–10 minutes, until set but not brown."
+    ],
+    "notes": [
+      "Added: Gran's card lists only the ingredients, so the steps, temperature and time are standard spritz ones."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-russian-tea-balls",
+    "title": "Gran's Russian Tea Balls",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "10–12 min",
+    "total": null,
+    "oven": "400°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "butter, softened"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "10X (powdered) sugar, plus more for rolling"
+      },
+      {
+        "q": "2 1/4",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "cashews (or other nuts), finely chopped"
+      }
+    ],
+    "steps": [
+      "Mix the butter, sugar and vanilla thoroughly. Stir in the flour and salt, then the nuts.",
+      "Chill the dough. Roll into 1-inch balls and place on ungreased cookie sheets.",
+      "Bake at 400°F for 10–12 minutes, until set but not brown.",
+      "While warm, roll in 10X sugar. Cool, then roll in sugar again."
+    ],
+    "notes": [
+      "Added: Gran's card lists only the ingredients; the steps follow the typed Russian Teacakes recipe in the same binder.",
+      "Also called Cashew Balls. Use cashews for the nuts."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    },
+    "aka": [
+      "Cashew Balls"
+    ]
+  },
+  {
+    "id": "grans-brown-edge-cookies",
+    "title": "Gran's Brown Edge Cookies",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "8–10 min",
+    "total": null,
+    "oven": "375°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "7",
+        "u": "sticks",
+        "n": "butter, softened"
+      },
+      {
+        "q": "7 1/2",
+        "u": "cups",
+        "n": "granulated sugar"
+      },
+      {
+        "q": "8",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "4",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "10",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "4",
+        "u": "Tbsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "4 1/2",
+        "u": "tsp",
+        "n": "salt"
+      }
+    ],
+    "steps": [
+      "Cream the butter and sugar. Beat in the eggs and vanilla.",
+      "Mix the flour, baking powder and salt and stir in.",
+      "Drop by teaspoonfuls 2 inches apart onto cookie sheets.",
+      "Bake at 375°F for 8–10 minutes, until the edges are browned."
+    ],
+    "notes": [
+      "Added: Gran's card lists only the ingredients, so the steps, temperature and time are standard for a brown-edge wafer.",
+      "A very big batch; it halves easily."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-lemon-pecan-dainties",
+    "title": "Gran's Lemon-Pecan Dainties",
+    "collection": "family",
+    "source": null,
+    "yield": "5 dozen",
+    "yieldNum": 5,
+    "yieldUnit": "dozen",
+    "prep": null,
+    "cook": "12–15 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [
+      "Christmas"
+    ],
+    "method": [
+      "Make-ahead"
+    ],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "2/3",
+        "u": "cup",
+        "n": "shortening"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "sugar"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg"
+      },
+      {
+        "q": "1",
+        "u": "Tbsp",
+        "n": "grated lemon peel"
+      },
+      {
+        "q": "1",
+        "u": "Tbsp",
+        "n": "lemon juice"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "sifted all-purpose flour"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "finely chopped pecans"
+      }
+    ],
+    "steps": [
+      "Thoroughly cream the shortening and sugar. Add the egg, lemon peel and lemon juice and beat well.",
+      "Sift together the dry ingredients and add to the creamed mixture, mixing well. Stir in the nuts.",
+      "Shape into rolls 2 inches across. Chill thoroughly.",
+      "Slice very thin and bake on a greased cookie sheet at 350°F for 12–15 minutes.",
+      "Cool slightly before removing from the pan."
+    ],
+    "notes": [
+      "From the typed cookbook pages in the binder."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-sand-tarts",
+    "title": "Gran's Sand Tarts",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "15–20 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "brown sugar"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "butter"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg, well beaten"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "2 1/2",
+        "u": "cups",
+        "n": "pastry flour"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg white, beaten",
+        "s": "Topping"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Colored sugar",
+        "s": "Topping"
+      },
+      {
+        "q": "1",
+        "u": "Tbsp",
+        "n": "sugar",
+        "s": "Topping"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "cinnamon",
+        "s": "Topping"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Nuts, for the tops",
+        "s": "Topping"
+      }
+    ],
+    "steps": [
+      "Mix the ingredients together. Roll out thin and cut into shapes.",
+      "Brush with the beaten egg white. Sprinkle with colored sugar, or with the sugar mixed with the cinnamon, and put a nut on top.",
+      "Bake at 350°F for 15–20 minutes or less."
+    ],
+    "notes": [
+      "Added: rolling out and cutting (the sheet doesn't say how to shape them)."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "grans-peanut-butter-cookies",
+    "title": "Gran's Peanut Butter Cookies",
+    "collection": "family",
+    "source": null,
+    "yield": "about 3 dozen",
+    "yieldNum": 3,
+    "yieldUnit": "dozen",
+    "prep": null,
+    "cook": "10–12 min",
+    "total": null,
+    "oven": "375°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Peanut Butter"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "soft shortening (half butter)"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "peanut butter"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "granulated sugar"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "brown sugar"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg"
+      },
+      {
+        "q": "1 1/4",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "3/4",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      }
+    ],
+    "steps": [
+      "Mix the shortening, peanut butter, sugars and egg thoroughly.",
+      "Blend all the dry ingredients and stir in. Chill.",
+      "Heat the oven to 375°F. Roll into balls the size of large walnuts and place 3 inches apart on a lightly greased baking sheet.",
+      "Flatten with a fork dipped in flour, crisscross.",
+      "Bake 10–12 minutes."
+    ],
+    "notes": [
+      "From the typed cookbook pages in the binder. Different from Nonna's Peanut Butter Cookies."
+    ],
+    "people": [
+      "Gran (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Gran (Connie Anello Zielski)",
+      "lastName": "Zielski",
+      "side": "Nonna's mother"
+    }
+  },
+  {
+    "id": "connie-cookies",
+    "title": "Connie Cookies",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "9–11 min",
+    "total": null,
+    "oven": "375°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "4",
+        "u": "sticks",
+        "n": "butter, softened"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "brown sugar"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "sugar"
+      },
+      {
+        "q": "4",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "4",
+        "u": "cups",
+        "n": "flour, plus 8 Tbsp"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "2",
+        "u": "bags",
+        "n": "chocolate chips"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "pecans"
+      }
+    ],
+    "steps": [
+      "Cream the butter and sugars. Beat in the eggs and vanilla.",
+      "Mix the flour, salt and baking soda and stir in.",
+      "Stir in the chocolate chips and pecans.",
+      "Drop by rounded spoonfuls onto ungreased cookie sheets. Bake at 375°F for 9–11 minutes."
+    ],
+    "notes": [
+      "Added: the sheet lists only the ingredients, so the steps, temperature and time are standard chocolate chip ones.",
+      "Nonna changed the margarine to butter and noted 4 sticks total."
+    ],
+    "people": [
+      "Nonna (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Nonna (Connie)",
+      "side": "Jesse's mother"
+    }
+  },
+  {
+    "id": "nonnas-toll-house-cookies",
+    "title": "Nonna's Toll House Cookies (Big Batch)",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "8–10 min",
+    "total": null,
+    "oven": "375°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "4 1/2",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "butter, softened"
+      },
+      {
+        "q": "1 1/2",
+        "u": "cups",
+        "n": "granulated sugar"
+      },
+      {
+        "q": "1 1/2",
+        "u": "cups",
+        "n": "brown sugar"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "4",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "2",
+        "u": "packages (12 oz)",
+        "n": "chocolate morsels"
+      }
+    ],
+    "steps": [
+      "Combine the flour, baking soda and salt.",
+      "Beat the butter, sugars and vanilla. Add the eggs.",
+      "Stir in the flour mixture and the chocolate morsels.",
+      "Drop by rounded spoonfuls onto ungreased cookie sheets. Bake at 375°F for 8–10 minutes."
+    ],
+    "notes": [
+      "This is the original Toll House recipe doubled.",
+      "Nonna's \"Large\" card doubles it again: 8 sticks butter, 4 cups brown sugar, 4 cups granulated sugar, 4 tsp vanilla, 8 eggs, 9 cups flour, 4 tsp salt, 4 tsp baking soda, 4 bags chocolate chips."
+    ],
+    "people": [
+      "Nonna (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Nonna (Connie)",
+      "side": "Jesse's mother"
+    }
+  },
+  {
+    "id": "nonnas-peanut-swirl",
+    "title": "Nonna's Peanut Swirl",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "22–27 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Peanut Butter",
+      "Chocolate"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "butter"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "sugar"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "chunky peanut butter"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "milk"
+      },
+      {
+        "q": "1 1/4",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "2",
+        "u": "packages (6 oz)",
+        "n": "chocolate chips"
+      }
+    ],
+    "steps": [
+      "Mix the butter and sugar. Beat in the peanut butter, egg and milk.",
+      "Mix the flour, salt and baking soda and stir into the peanut butter mixture.",
+      "Spread in a greased 9x13-inch pan. Sprinkle the chocolate chips over the top.",
+      "Put in a 350°F oven for 2 minutes to soften the chips, then swirl them through the top with a knife.",
+      "Bake 20–25 minutes more. Cool and cut into bars."
+    ],
+    "notes": [
+      "Added: the pan, swirling, temperature and time aren't on the card; this is the standard peanut swirl bar method.",
+      "Nonna's card has a double column: 1 cup butter, 2 cups sugar, 1 cup chunky peanut butter, 2 eggs, 4 Tbsp milk, 2½ cups flour, 1 tsp salt, 1 tsp baking soda, 24 oz chocolate chips."
+    ],
+    "people": [
+      "Nonna (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Nonna (Connie)",
+      "side": "Jesse's mother"
+    }
+  },
+  {
+    "id": "nonnas-monster-cookies",
+    "title": "Nonna's Monster Cookies",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "12 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Peanut Butter",
+      "Chocolate"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "6",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "2 1/4",
+        "u": "cups",
+        "n": "brown sugar"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "white sugar"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "white Karo syrup"
+      },
+      {
+        "q": "4",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1/2",
+        "u": "lb",
+        "n": "margarine"
+      },
+      {
+        "q": "3",
+        "u": "cups",
+        "n": "peanut butter"
+      },
+      {
+        "q": "9",
+        "u": "cups",
+        "n": "oatmeal"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "chocolate chips"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "M&M's"
+      }
+    ],
+    "steps": [
+      "Mix all ingredients.",
+      "Drop onto a greased cookie sheet. Bake at 350°F for 12 minutes.",
+      "Let stand a few minutes before removing."
+    ],
+    "notes": [],
+    "people": [
+      "Nonna (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Nonna (Connie)",
+      "side": "Jesse's mother"
+    }
+  },
+  {
+    "id": "nonnas-incredible-sugar-cookies",
+    "title": "Nonna's Incredible Cookie Sugar Cookies",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "10–12 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "butter, softened"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "sugar, plus more for rolling"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "baking powder"
+      }
+    ],
+    "steps": [
+      "Cream the butter and sugar. Beat in the egg.",
+      "Mix the flour and baking powder and stir in.",
+      "Roll into 1-inch balls, roll in sugar and flatten slightly on cookie sheets.",
+      "Bake at 350°F for 10–12 minutes, until set and barely golden."
+    ],
+    "notes": [
+      "Added: Nonna's card lists only the ingredients, so the steps, temperature and time are standard.",
+      "Card reads \"Sugar Cookies – Incredible Cookie.\""
+    ],
+    "people": [
+      "Nonna (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Nonna (Connie)",
+      "side": "Jesse's mother"
+    }
+  },
+  {
+    "id": "nonnas-incredible-oatmeal-cookies",
+    "title": "Nonna's Incredible Cookie Oatmeal Cookies",
+    "collection": "family",
+    "source": null,
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "12–15 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1 1/2",
+        "u": "cups",
+        "n": "butter (3 sticks)"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "brown sugar"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "granulated sugar"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "water"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "6",
+        "u": "cups",
+        "n": "oats, uncooked"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "all-purpose flour"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "3",
+        "u": "cups",
+        "n": "raisins"
+      },
+      {
+        "q": "3",
+        "u": "Tbsp",
+        "n": "butter",
+        "s": "Icing"
+      },
+      {
+        "q": "1",
+        "u": "lb",
+        "n": "10X (powdered) sugar",
+        "s": "Icing"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla",
+        "s": "Icing"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Milk, to consistency",
+        "s": "Icing"
+      }
+    ],
+    "steps": [
+      "Beat the butter, sugars, eggs, water and vanilla.",
+      "Add the oats, flour, salt and baking soda. Add the raisins.",
+      "Drop by rounded spoonfuls onto cookie sheets. Bake at 350°F for 12–15 minutes.",
+      "Icing: mix the butter, 10X sugar and vanilla, adding milk to a spreading consistency. Ice the cooled cookies."
+    ],
+    "notes": [
+      "Added: bake time and shaping (the card gives only 350°).",
+      "The card's left-hand column doubles everything (6 sticks butter, 4 cups brown sugar, 12 cups oats and so on)."
+    ],
+    "people": [
+      "Nonna (Connie)"
+    ],
+    "from": {
+      "kind": "kitchen",
+      "called": "Nonna (Connie)",
+      "side": "Jesse's mother"
+    }
+  },
+  {
+    "id": "kims-jelly-cookies",
+    "title": "Kim's Jelly Cookies",
+    "collection": "collected",
+    "source": "Kim, via Nonna's recipe binder",
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "15 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1/2",
+        "u": "lb",
+        "n": "butter (2 sticks)"
+      },
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "sugar"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "egg yolks"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Jelly or jam, for filling"
+      }
+    ],
+    "steps": [
+      "Melt the butter. Add the egg yolks and beat 2 minutes. Add the sugar and vanilla.",
+      "Add the flour and salt and mix well.",
+      "Roll into balls and make a finger hole in each for the jelly. Fill with jelly.",
+      "Bake at 350°F for 15 minutes."
+    ],
+    "notes": [
+      "Kim's card has a double column: 1 lb (4 sticks) butter, 1½ cups sugar, ½ tsp salt, 4 egg yolks, 4 cups flour, 2 tsp vanilla."
+    ],
+    "tt": true
+  },
+  {
+    "id": "stephanies-ginger-cookies",
+    "title": "Stephanie's Ginger Cookies",
+    "collection": "collected",
+    "source": "Stephanie, via Nonna's recipe binder",
+    "yield": "about 60 cookies",
+    "yieldNum": 60,
+    "yieldUnit": "cookies",
+    "prep": null,
+    "cook": "10–12 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "2/3",
+        "u": "cup",
+        "n": "oil or melted shortening"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "sugar, plus more for dipping"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg"
+      },
+      {
+        "q": "1/4",
+        "u": "cup",
+        "n": "molasses"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "sifted flour"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "cinnamon"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "ginger"
+      }
+    ],
+    "steps": [
+      "Mix the oil and sugar. Add the egg and beat until fluffy. Stir in the molasses.",
+      "Add the sifted dry ingredients.",
+      "Roll a teaspoon of dough into a ball and dip it in sugar.",
+      "Bake on an ungreased cookie sheet, 3 inches apart, at 350°F for 10–12 minutes."
+    ],
+    "notes": [
+      "Stephanie's card is dated May 1979."
+    ],
+    "tt": true
+  },
+  {
+    "id": "stephanies-garden-sugar-cookies",
+    "title": "Stephanie's Garden Sugar Cookies",
+    "collection": "collected",
+    "source": "Stephanie, via Nonna's recipe binder",
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "10–12 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "2 1/2",
+        "u": "cups",
+        "n": "sifted flour"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "cream of tartar"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "margarine"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "lemon juice"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "sugar"
+      },
+      {
+        "q": "3",
+        "u": null,
+        "n": "egg yolks"
+      }
+    ],
+    "steps": [
+      "Sift the first 4 ingredients and set aside.",
+      "Cream the margarine, sugar, egg yolks, vanilla and lemon juice.",
+      "Stir in the dry ingredients. Roll into 1-inch balls and place 2 inches apart on ungreased cookie sheets.",
+      "Bake at 350°F for 10–12 minutes, until the edges are just golden."
+    ],
+    "notes": [
+      "Added: the card's method stops at \"Cream…\" (the back wasn't photographed), so the last steps, temperature and time are standard.",
+      "Stephanie's card is dated May 1979."
+    ],
+    "tt": true
+  },
+  {
+    "id": "stephanies-oatmeal-apple-cookies",
+    "title": "Stephanie's Oatmeal-Apple Cookies",
+    "collection": "collected",
+    "source": "Stephanie, via Nonna's recipe binder",
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "10 min",
+    "total": null,
+    "oven": "375°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Fruit"
+    ],
+    "season": [
+      "Fall"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1/3",
+        "u": "cup",
+        "n": "shortening"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "brown sugar"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "eggs, beaten"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "quick oats"
+      },
+      {
+        "q": "1 1/2",
+        "u": "cups",
+        "n": "chopped raisins"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "chopped raw apples"
+      },
+      {
+        "q": "1 3/4",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "cinnamon"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "nuts"
+      }
+    ],
+    "steps": [
+      "Cream the shortening and brown sugar. Beat in the eggs.",
+      "Stir in the oats, raisins and apples.",
+      "Mix the flour, salt, baking powder, baking soda and cinnamon and stir in. Add the nuts.",
+      "Drop by teaspoonfuls onto a greased cookie sheet. Bake at 375°F for 10 minutes."
+    ],
+    "notes": [
+      "Stephanie's card is dated May 1979. Nonna finished it in green ink and wrote \"Moist.\""
+    ],
+    "tt": true
+  },
+  {
+    "id": "toni-scarans-italian-cookies",
+    "title": "Toni Scaran's Italian Cookies",
+    "collection": "collected",
+    "source": "Toni Scaran, via Nonna's recipe binder",
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "7–8 min",
+    "total": null,
+    "oven": "425°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "Crisco"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "sugar"
+      },
+      {
+        "q": "7",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "1/4",
+        "u": "cup",
+        "n": "milk"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "anise flavoring"
+      },
+      {
+        "q": "4",
+        "u": "cups",
+        "n": "flour, plus more if needed"
+      },
+      {
+        "q": "7",
+        "u": "tsp",
+        "n": "baking powder"
+      }
+    ],
+    "steps": [
+      "Cream the Crisco and sugar. Add the eggs one at a time, beating after each.",
+      "Add the milk and anise flavoring.",
+      "Add 2 cups of flour and beat it in. Then add 2 more cups of flour and the baking powder. If necessary, add more flour a little at a time.",
+      "Drop by teaspoonfuls onto an ungreased cookie sheet. Bake at 425°F for 7–8 minutes."
+    ],
+    "notes": [
+      "One of Toni's two copies is written on a December 1975 calendar page."
+    ],
+    "tt": true
+  },
+  {
+    "id": "lori-frisones-pignoli-cookies",
+    "title": "Lori Frisone's Pignoli Cookies",
+    "collection": "collected",
+    "source": "Lori Frisone, via Nonna's recipe binder",
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "20 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "7",
+        "u": "lbs",
+        "n": "almond paste (Impero Foods)"
+      },
+      {
+        "q": "4",
+        "u": "lbs",
+        "n": "white sugar"
+      },
+      {
+        "q": "1",
+        "u": "small bottle",
+        "n": "almond extract"
+      },
+      {
+        "q": "16",
+        "u": null,
+        "n": "egg whites"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Sliced almonds, for coating"
+      }
+    ],
+    "steps": [
+      "Mix the almond paste, sugar, almond extract and egg whites into a smooth dough.",
+      "Roll the dough into balls and dip them into sliced almonds.",
+      "Place on a greased cookie sheet, almond side up. Flatten slightly.",
+      "Bake at 350°F for 20 minutes."
+    ],
+    "notes": [
+      "Added: the first mixing step (the card starts at rolling the dough).",
+      "A bakery-size batch. Lori's version uses sliced almonds instead of pine nuts. Divide everything by 4 for a home batch (1¾ lbs almond paste, 1 lb sugar, 4 egg whites)."
+    ],
+    "tt": true
+  },
+  {
+    "id": "jessicas-snickerdoodles",
+    "title": "Jessica's Snickerdoodles",
+    "collection": "collected",
+    "source": "Jessica, via Nonna's recipe binder",
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "10 min",
+    "total": null,
+    "oven": "400°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "butter"
+      },
+      {
+        "q": "1 1/2",
+        "u": "cups",
+        "n": "sugar"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "2 3/4",
+        "u": "cups",
+        "n": "flour, sifted"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "cream of tartar"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "sugar",
+        "s": "Coating"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "almond extract",
+        "s": "Coating"
+      }
+    ],
+    "steps": [
+      "Cream the butter and sugar. Beat in the eggs.",
+      "Sift the flour, cream of tartar, baking soda and salt and stir in.",
+      "Mix the 2 Tbsp sugar with the almond extract and hold on the side.",
+      "Make balls and roll them in the sugar mixture. Flatten with a glass.",
+      "Bake at 400°F for 10 minutes."
+    ],
+    "notes": [
+      "Jessica's coating uses almond extract instead of the usual cinnamon."
+    ],
+    "tt": true
+  },
+  {
+    "id": "ms-carols-sugar-cookies",
+    "title": "Ms. Carol's Sugar Cookies",
+    "collection": "collected",
+    "source": "Ms. Carol, via Nonna's recipe binder",
+    "yield": "about 2 dozen",
+    "yieldNum": 2,
+    "yieldUnit": "dozen",
+    "prep": null,
+    "cook": "8 min",
+    "total": null,
+    "oven": "375°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "butter"
+      },
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "sugar"
+      },
+      {
+        "q": "1–2",
+        "u": null,
+        "n": "egg yolks"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "milk"
+      },
+      {
+        "q": "1 1/2",
+        "u": "cups",
+        "n": "flour"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "baking powder"
+      }
+    ],
+    "steps": [
+      "Cream the butter, sugar, egg yolks and vanilla. Beat in the milk.",
+      "Sift the flour, salt and baking powder into the bowl and mix.",
+      "Roll into 1-inch balls (or chill and roll out to cut shapes) and place on cookie sheets.",
+      "Bake at 375°F for 8 minutes."
+    ],
+    "notes": [
+      "Added: shaping (the card goes from mixing straight to 375° for 8 minutes)."
+    ],
+    "tt": true
+  },
+  {
+    "id": "john-heilers-chocolate-mousse-cake",
+    "title": "John Heiler's Chocolate Mousse Cake",
+    "collection": "collected",
+    "source": "John Heiler, via Nonna's recipe binder",
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": null,
+    "total": null,
+    "oven": null,
+    "course": [
+      "Cakes & Pies"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "box",
+        "n": "super moist cake mix, plus what the box calls for"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Heavy cream (see note)",
+        "s": "Chocolate filling"
+      },
+      {
+        "q": "2 1/2",
+        "u": "cups",
+        "n": "sifted confectioners' sugar",
+        "s": "Chocolate filling"
+      },
+      {
+        "q": "1 1/4",
+        "u": "cups",
+        "n": "sifted unsweetened cocoa",
+        "s": "Chocolate filling"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "vanilla extract",
+        "s": "Chocolate filling"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt",
+        "s": "Chocolate filling"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "unflavored gelatin",
+        "s": "Chocolate filling"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "cold water",
+        "s": "Chocolate filling"
+      }
+    ],
+    "steps": [
+      "Prepare the cake mix and bake in a greased and floured bundt pan until done, per the box instructions.",
+      "While it bakes, make the filling: in a large bowl combine the cream, sugar, cocoa, vanilla and salt. Just blend on low speed. Refrigerate 1 hour.",
+      "Sprinkle the gelatin over the 2 Tbsp cold water to soften. Stir over low heat until dissolved, then set aside to cool.",
+      "When the cake is completely cool, cut it in half from side to side. Save the top half. In the bottom half, use a tablespoon to scoop out a channel 1 inch deep and the width of the spoon. Save the cake.",
+      "Take the filling from the fridge, add the cooled gelatin and beat on high speed until stiff.",
+      "Fill the scooped-out bottom layer with chocolate filling. Place the top half on and fill the center hole with filling. If there's enough left, cover the cake.",
+      "Refrigerate the whole cake until ready to serve."
+    ],
+    "notes": [
+      "Estimate: the cream amount is scratched out on the card; it reads about \"(5 pints).\" Around 2½ pints (5 cups) suits this much sugar and cocoa; check before making.",
+      "The name on the card is hard to read; it looks like \"John Heiler.\""
+    ],
+    "tt": true
+  },
+  {
+    "id": "toffee-treats",
+    "title": "Toffee Treats",
+    "collection": "collected",
+    "source": "Typed sheet in Nonna's binder",
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "5–7 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Candy"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1/4",
+        "u": "box",
+        "n": "saltine crackers"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "sugar"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "butter or margarine"
+      },
+      {
+        "q": "1",
+        "u": "large bag",
+        "n": "chocolate chips"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Chopped walnuts (optional)"
+      }
+    ],
+    "steps": [
+      "Preheat the oven to 350°F. Cover a large cookie sheet with aluminum foil and grease with butter. Cover with saltine crackers.",
+      "Bring the sugar and butter to a boil and continue to boil 2½ minutes. Pour over the crackers and spread fast.",
+      "Bake 5–7 minutes.",
+      "Spread the chocolate chips over the top like icing. Top with chopped walnuts if desired."
+    ],
+    "notes": []
+  },
+  {
+    "id": "irish-cream",
+    "title": "Homemade Irish Cream",
+    "collection": "collected",
+    "source": "Typed sheet in Nonna's binder",
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": null,
+    "total": null,
+    "oven": null,
+    "course": [
+      "Beverages"
+    ],
+    "main": [],
+    "season": [
+      "Christmas",
+      "St. Patrick's Day"
+    ],
+    "method": [
+      "No-bake",
+      "Make-ahead"
+    ],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "heavy whipping cream"
+      },
+      {
+        "q": "1",
+        "u": "can (14 oz)",
+        "n": "sweetened condensed milk"
+      },
+      {
+        "q": "1 2/3",
+        "u": "cups",
+        "n": "whiskey"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "instant coffee"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "chocolate syrup"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla"
+      }
+    ],
+    "steps": [
+      "Put all the ingredients in a blender and mix on high for 30 seconds.",
+      "Refrigerate. Shake before serving over ice."
+    ],
+    "notes": [
+      "Should keep at least 2 months in the refrigerator."
+    ]
+  },
+  {
+    "id": "peanut-butter-bon-bons",
+    "title": "Peanut Butter Bon Bons",
+    "collection": "collected",
+    "source": "Typed sheet in Nonna's binder",
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": null,
+    "total": null,
+    "oven": null,
+    "course": [
+      "Candy"
+    ],
+    "main": [
+      "Peanut Butter",
+      "Chocolate"
+    ],
+    "season": [
+      "Christmas"
+    ],
+    "method": [
+      "No-bake"
+    ],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "box (1 lb)",
+        "n": "powdered sugar"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "margarine (2 cubes)"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "peanut butter"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Chocolate chips or chocolate almond bark, for dipping"
+      }
+    ],
+    "steps": [
+      "Mix all the ingredients except the chocolate. Shape into round balls. Chill.",
+      "Melt the chocolate. Insert a toothpick in each ball and dip into the melted chocolate.",
+      "Chill until set."
+    ],
+    "notes": []
+  },
+  {
+    "id": "mrs-fields-blue-ribbon-chocolate-chip",
+    "title": "Blue-Ribbon Chocolate Chip Cookies",
+    "collection": "collected",
+    "source": "Mrs. Fields Cookie Book",
+    "yield": "3½ dozen",
+    "yieldNum": 3,
+    "yieldUnit": "½ dozen",
+    "prep": null,
+    "cook": "22–24 min",
+    "total": null,
+    "oven": "300°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "2 1/2",
+        "u": "cups",
+        "n": "all-purpose flour"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "dark brown sugar, firmly packed"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "white sugar"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "salted butter, softened"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "large eggs"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "pure vanilla extract"
+      },
+      {
+        "q": "2",
+        "u": "cups (12 oz)",
+        "n": "semisweet chocolate chips"
+      }
+    ],
+    "steps": [
+      "Preheat the oven to 300°F.",
+      "In a medium bowl combine the flour, soda and salt. Mix well with a wire whisk. Set aside.",
+      "In a large bowl with an electric mixer, blend the sugars at medium speed. Add the butter and mix to form a grainy paste, scraping down the sides of the bowl. Add the eggs and vanilla and mix at medium speed until light and fluffy.",
+      "Add the flour mixture and chocolate chips and blend at low speed until just mixed. Do not overmix.",
+      "Drop by rounded tablespoons onto ungreased cookie sheets, 2 inches apart. Bake 22–24 minutes or until golden brown. Transfer immediately to a cool surface with a spatula."
+    ],
+    "notes": [
+      "The cookies spread quite a bit, so leave the full 2 inches."
+    ]
+  },
+  {
+    "id": "mrs-fields-soft-chewy-peanut-butter",
+    "title": "Soft and Chewy Peanut Butter Cookies",
+    "collection": "collected",
+    "source": "Mrs. Fields Cookie Book",
+    "yield": "3½ dozen",
+    "yieldNum": 3,
+    "yieldUnit": "½ dozen",
+    "prep": null,
+    "cook": "18–22 min",
+    "total": null,
+    "oven": "300°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "all-purpose flour"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1 1/4",
+        "u": "cups",
+        "n": "dark brown sugar, firmly packed"
+      },
+      {
+        "q": "1 1/4",
+        "u": "cups",
+        "n": "white sugar"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "salted butter, softened"
+      },
+      {
+        "q": "3",
+        "u": null,
+        "n": "large eggs"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "creamy peanut butter"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "pure vanilla extract"
+      }
+    ],
+    "steps": [
+      "Preheat the oven to 300°F.",
+      "In a medium bowl combine the flour, soda and salt. Mix well with a wire whisk. Set aside.",
+      "In a large bowl blend the sugars with an electric mixer at medium speed. Add the butter and mix to form a grainy paste, scraping the sides of the bowl. Add the eggs, peanut butter and vanilla and mix at medium speed until light and fluffy.",
+      "Add the flour mixture and mix at low speed until just mixed. Do not overmix.",
+      "Drop by rounded tablespoons onto ungreased cookie sheets, 1½ inches apart. With a wet fork, gently press a crisscross pattern on top. Bake 18–22 minutes, until slightly brown along the edges. Transfer immediately to a cool surface."
+    ],
+    "notes": [
+      "Variation: add 2 cups coarsely chopped semisweet chocolate bar or chocolate chips to the flour mixture.",
+      "Dip the fork in water after each cookie to keep the dough from sticking."
+    ]
+  },
+  {
+    "id": "mrs-fields-nutty-white-chunk",
+    "title": "Nutty White Chunk Cookies",
+    "collection": "collected",
+    "source": "Mrs. Fields Cookie Book",
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "20–22 min",
+    "total": null,
+    "oven": "300°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "2 1/4",
+        "u": "cups",
+        "n": "all-purpose flour"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "light brown sugar, firmly packed"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "white sugar"
+      },
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "salted butter, softened"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "large eggs"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "pure vanilla extract"
+      },
+      {
+        "q": "1",
+        "u": "cup (4 oz)",
+        "n": "pecans, chopped"
+      },
+      {
+        "q": "1 1/2",
+        "u": "cups (8 oz)",
+        "n": "white chocolate bar, coarsely chopped"
+      }
+    ],
+    "steps": [
+      "Preheat the oven to 300°F.",
+      "In a medium bowl combine the flour, soda and salt. Mix well with a wire whisk. Set aside.",
+      "In a large bowl with an electric mixer, blend the sugars at medium speed. Add the butter and mix to form a grainy paste, scraping down the sides. Add the eggs and vanilla and beat at medium speed until light and fluffy.",
+      "Add the flour mixture, pecans and white chocolate and blend at low speed until just combined. Do not overmix.",
+      "Drop by rounded tablespoons onto ungreased cookie sheets, 2 inches apart. Bake 20–22 minutes or until the edges just begin to turn golden brown. Transfer immediately to a cool, flat surface."
+    ],
+    "notes": []
+  },
+  {
+    "id": "mrs-fields-oatmeal-raisin-chews",
+    "title": "Oatmeal Raisin Chews",
+    "collection": "collected",
+    "source": "Mrs. Fields Cookie Book",
+    "yield": "3 dozen",
+    "yieldNum": 3,
+    "yieldUnit": "dozen",
+    "prep": null,
+    "cook": "22–24 min",
+    "total": null,
+    "oven": "300°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "2 1/4",
+        "u": "cups",
+        "n": "all-purpose flour"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "quick oats (not instant)"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "dark brown sugar, packed"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "white sugar"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "salted butter, softened"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "honey"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "pure vanilla extract"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "large eggs"
+      },
+      {
+        "q": "1 1/2",
+        "u": "cups (8 oz)",
+        "n": "raisins"
+      },
+      {
+        "q": "1/2",
+        "u": "cup (3 oz)",
+        "n": "walnuts, chopped (optional)"
+      }
+    ],
+    "steps": [
+      "Preheat the oven to 300°F.",
+      "In a medium bowl combine the flour, soda, salt and oats. Mix well with a wire whisk and set aside.",
+      "In a large bowl blend the sugars with an electric mixer at medium speed. Add the butter and mix to form a grainy paste. Scrape down the sides, then add the honey, vanilla and eggs. Mix at medium speed until light and fluffy.",
+      "Add the flour mixture, raisins and walnuts and blend at low speed just until combined. Do not overmix.",
+      "Drop by rounded tablespoons onto ungreased cookie sheets, 1½ inches apart. Bake 22–24 minutes, until light golden brown. Transfer immediately to a cool flat surface."
+    ],
+    "notes": [
+      "Makes about 3½ dozen with the walnuts."
+    ]
+  },
+  {
+    "id": "mrs-fields-pecan-supremes",
+    "title": "Pecan Supremes",
+    "collection": "collected",
+    "source": "Mrs. Fields Cookie Book",
+    "yield": "3 dozen",
+    "yieldNum": 3,
+    "yieldUnit": "dozen",
+    "prep": null,
+    "cook": "20–22 min",
+    "total": null,
+    "oven": "300°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "all-purpose flour"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "quick oats"
+      },
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "dark brown sugar, packed"
+      },
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "white sugar"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "salted butter, softened"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "large eggs"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "pure vanilla extract"
+      },
+      {
+        "q": "1",
+        "u": "cup (4 oz)",
+        "n": "chopped pecans"
+      },
+      {
+        "q": "1",
+        "u": "cup (6 oz)",
+        "n": "semisweet chocolate chips"
+      }
+    ],
+    "steps": [
+      "Preheat the oven to 300°F.",
+      "In a medium bowl combine the flour, soda, salt and oats. Mix well with a wire whisk and set aside.",
+      "In a large bowl blend the sugars with an electric mixer at medium speed. Add the butter and mix to form a grainy paste. Scrape down the sides, then add the eggs and vanilla. Beat at medium speed until light and fluffy.",
+      "Add the flour mixture, pecans and chocolate chips and blend at low speed just until combined. Do not overmix.",
+      "Drop by rounded tablespoons onto ungreased cookie sheets, 1½ inches apart. Bake 20–22 minutes. Transfer immediately to a cool, flat surface."
+    ],
+    "notes": []
+  },
+  {
+    "id": "mrs-fields-cinnamon-sugar-butter",
+    "title": "Cinnamon Sugar Butter Cookies",
+    "collection": "collected",
+    "source": "Mrs. Fields Cookie Book",
+    "yield": "3 dozen",
+    "yieldNum": 3,
+    "yieldUnit": "dozen",
+    "prep": null,
+    "cook": "20–22 min",
+    "total": null,
+    "oven": "300°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "3",
+        "u": "Tbsp",
+        "n": "white sugar",
+        "s": "Topping"
+      },
+      {
+        "q": "1",
+        "u": "Tbsp",
+        "n": "ground cinnamon",
+        "s": "Topping"
+      },
+      {
+        "q": "2 1/2",
+        "u": "cups",
+        "n": "all-purpose flour",
+        "s": "Cookies"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "baking soda",
+        "s": "Cookies"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt",
+        "s": "Cookies"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "dark brown sugar, packed",
+        "s": "Cookies"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "white sugar",
+        "s": "Cookies"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "salted butter, softened",
+        "s": "Cookies"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "large eggs",
+        "s": "Cookies"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "pure vanilla extract",
+        "s": "Cookies"
+      }
+    ],
+    "steps": [
+      "Preheat the oven to 300°F.",
+      "In a small bowl combine the sugar and cinnamon for the topping. Set aside.",
+      "In a medium bowl combine the flour, soda and salt. Mix well with a wire whisk and set aside.",
+      "In a large bowl blend the sugars with an electric mixer at medium speed. Add the butter and mix to form a grainy paste. Scrape the bowl, then add the eggs and vanilla. Mix at medium speed until light and fluffy.",
+      "Add the flour mixture and blend at low speed just until combined. Do not overmix. Shape into 1-inch balls and roll each in the cinnamon-sugar topping.",
+      "Place on ungreased cookie sheets, 2 inches apart. Bake 20–22 minutes. Immediately transfer to a cool surface."
+    ],
+    "notes": [
+      "Estimate: the bake time is cut off at the edge of the page; 20–22 minutes matches the other cookies in the book."
+    ]
+  },
+  {
+    "id": "mm-chocolate-chipper-champs",
+    "title": "Chocolate Chipper Champs",
+    "collection": "collected",
+    "source": "M&M's / Gold Medal flour ad, from Nonna's binder",
+    "yield": "about 2½ dozen",
+    "yieldNum": 2,
+    "yieldUnit": "½ dozen",
+    "prep": null,
+    "cook": "10–12 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1 1/3",
+        "u": "cups",
+        "n": "packed brown sugar"
+      },
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "margarine or butter, softened"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "2 1/4",
+        "u": "cups",
+        "n": "Gold Medal all-purpose flour"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "M&M's plain chocolate candies, plus more for the tops"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "chopped nuts"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 350°F. Mix the brown sugar, margarine, vanilla and eggs in a large bowl until well blended.",
+      "Stir in the remaining ingredients.",
+      "Drop by rounded tablespoonfuls about 3 inches apart onto a lightly greased cookie sheet. Press 3 or 4 additional candies into each cookie if desired.",
+      "Bake until light brown, 10–12 minutes. Cool slightly; remove to a wire rack."
+    ],
+    "notes": []
+  },
+  {
+    "id": "mm-super-snack-bars",
+    "title": "Super Snack Bars",
+    "collection": "collected",
+    "source": "M&M's / Gold Medal flour ad, from Nonna's binder",
+    "yield": "32 bars",
+    "yieldNum": 32,
+    "yieldUnit": "bars",
+    "prep": null,
+    "cook": "35–40 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "granulated sugar"
+      },
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "packed brown sugar"
+      },
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "margarine or butter, softened"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "Gold Medal all-purpose flour"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "whole wheat flake cereal, slightly crushed"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "chopped pecans"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "M&M's plain chocolate candies"
+      },
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "quick-cooking oats"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 350°F. Mix the sugars, margarine, vanilla and eggs in a large bowl until well blended.",
+      "Stir in the flour, cereal, ¾ cup of the pecans, ⅔ cup of the candies, the oats, baking soda, baking powder and salt.",
+      "Spread in an ungreased 13x9x2-inch pan. Sprinkle with the remaining pecans and candies.",
+      "Bake until golden brown, 35–40 minutes. Cool; cut into bars about 2x1¼ inches."
+    ],
+    "notes": []
+  },
+  {
+    "id": "mm-double-chocolate-brownies",
+    "title": "Double Chocolate Brownies",
+    "collection": "collected",
+    "source": "M&M's / Gold Medal flour ad, from Nonna's binder",
+    "yield": "32 brownies",
+    "yieldNum": 32,
+    "yieldUnit": "brownies",
+    "prep": null,
+    "cook": "about 30 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "4",
+        "u": "oz",
+        "n": "unsweetened chocolate"
+      },
+      {
+        "q": "2/3",
+        "u": "cup",
+        "n": "shortening"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "sugar"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "4",
+        "u": null,
+        "n": "eggs"
+      },
+      {
+        "q": "1 1/4",
+        "u": "cups",
+        "n": "Gold Medal all-purpose flour"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "M&M's plain chocolate candies"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 350°F. Grease a 13x9x2-inch pan.",
+      "Heat the chocolate and shortening in a 3-quart saucepan over low heat until melted. Remove from heat; mix in the sugar, vanilla and eggs.",
+      "Stir in the remaining ingredients except the candies. Spread in the pan. Sprinkle with the candies and press lightly.",
+      "Bake until the brownies begin to pull away from the sides of the pan, about 30 minutes. Do not overbake. Cool completely; cut into bars about 2x1½ inches."
+    ],
+    "notes": [
+      "Nonna wrote \"Butter M&M\" at the top of this one."
+    ]
+  },
+  {
+    "id": "mm-colorful-granola-hermits",
+    "title": "Colorful Granola Hermits",
+    "collection": "collected",
+    "source": "M&M's / Gold Medal flour ad, from Nonna's binder",
+    "yield": "about 4 dozen",
+    "yieldNum": 4,
+    "yieldUnit": "dozen",
+    "prep": null,
+    "cook": "8–10 min",
+    "total": null,
+    "oven": "375°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "packed brown sugar"
+      },
+      {
+        "q": "1/4",
+        "u": "cup",
+        "n": "shortening"
+      },
+      {
+        "q": "1/4",
+        "u": "cup",
+        "n": "margarine or butter, softened"
+      },
+      {
+        "q": "1/4",
+        "u": "cup",
+        "n": "cold coffee"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "ground cinnamon"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "ground nutmeg"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg"
+      },
+      {
+        "q": "1 3/4",
+        "u": "cups",
+        "n": "Gold Medal all-purpose flour"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "raisins"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "granola, slightly crushed"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "M&M's plain chocolate candies, plus more for the tops"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 375°F. Mix the brown sugar, shortening, margarine, coffee, baking soda, salt, cinnamon, nutmeg and egg in a large bowl until well blended.",
+      "Stir in the remaining ingredients.",
+      "Drop by rounded teaspoonfuls about 2 inches apart onto an ungreased cookie sheet. Press 3 or 4 additional candies into each cookie if desired.",
+      "Bake until almost no indentation remains when touched, 8–10 minutes. Immediately remove to a wire rack."
+    ],
+    "notes": []
+  },
+  {
+    "id": "chocolate-oatmeal-cookies",
+    "title": "Chocolate-Oatmeal Cookies",
+    "collection": "collected",
+    "source": "M&M's / Gold Medal flour ad, from Nonna's binder",
+    "yield": "about 6 dozen",
+    "yieldNum": 6,
+    "yieldUnit": "dozen",
+    "prep": null,
+    "cook": "10–12 min",
+    "total": null,
+    "oven": "350°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1 1/2",
+        "u": "cups",
+        "n": "sugar"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "shortening"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "margarine or butter, softened"
+      },
+      {
+        "q": "1/4",
+        "u": "cup",
+        "n": "water"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg"
+      },
+      {
+        "q": "3",
+        "u": "cups",
+        "n": "quick-cooking oats"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "Gold Medal all-purpose flour"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "chocolate chips"
+      },
+      {
+        "q": "1/3",
+        "u": "cup",
+        "n": "cocoa"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 350°F. Mix the sugar, shortening, margarine, water, vanilla and egg in a large bowl until well blended.",
+      "Stir in the remaining ingredients.",
+      "Drop by rounded teaspoonfuls about 2 inches apart onto an ungreased cookie sheet.",
+      "Bake until almost no indentation remains when touched, 10–12 minutes. Immediately remove to a wire rack."
+    ],
+    "notes": [
+      "The family makes these with chocolate chips. The original ad uses 1 cup M&M's plain chocolate candies, with 3 or 4 more pressed into each cookie."
+    ],
+    "tt": true
+  },
+  {
+    "id": "bc-peppermint-pinwheels",
+    "title": "Peppermint Pinwheels",
+    "collection": "collected",
+    "source": "Betty Crocker's Cooky Book (typed copy in Nonna's binder)",
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "10–12 min",
+    "total": null,
+    "oven": "400°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [
+      "Christmas"
+    ],
+    "method": [
+      "Make-ahead"
+    ],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "butter or margarine"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "sugar"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "mint extract"
+      },
+      {
+        "q": "1 1/2",
+        "u": "cups",
+        "n": "sifted all-purpose flour"
+      },
+      {
+        "q": "2",
+        "u": "tsp",
+        "n": "baking powder"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "2",
+        "u": "squares (2 oz)",
+        "n": "chocolate, melted"
+      }
+    ],
+    "steps": [
+      "Cream the butter and sugar thoroughly. Beat in the egg and mint extract.",
+      "Fold in the sifted dry ingredients, mixing well. Divide the dough in half. To one half add the melted chocolate. Chill.",
+      "Roll each half separately into oblongs about ⅛ inch thick. Place the dark dough on the light and roll as for a jelly roll. Wrap in waxed paper and chill.",
+      "Slice thin and bake on a greased cookie sheet at 400°F for 10–12 minutes."
+    ],
+    "notes": []
+  },
+  {
+    "id": "bc-chocolate-spritz",
+    "title": "Chocolate Spritz",
+    "collection": "collected",
+    "source": "Betty Crocker's Cooky Book (typed copy in Nonna's binder)",
+    "yield": "about 6 dozen",
+    "yieldNum": 6,
+    "yieldUnit": "dozen",
+    "prep": null,
+    "cook": "7–10 min",
+    "total": null,
+    "oven": "400°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [
+      "Chocolate"
+    ],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "soft butter"
+      },
+      {
+        "q": "2/3",
+        "u": "cup",
+        "n": "sugar"
+      },
+      {
+        "q": "3",
+        "u": null,
+        "n": "egg yolks"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "almond or vanilla flavoring"
+      },
+      {
+        "q": "2 1/2",
+        "u": "cups",
+        "n": "Gold Medal flour"
+      },
+      {
+        "q": "2",
+        "u": "squares (2 oz)",
+        "n": "unsweetened chocolate, melted"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 400°F. Mix the butter, sugar, egg yolks and flavoring thoroughly. Blend in the melted chocolate.",
+      "Work in the flour.",
+      "Using one-fourth of the dough at a time, force it through a cookie press onto an ungreased baking sheet in desired shapes.",
+      "Bake 7–10 minutes, until set but not brown."
+    ],
+    "notes": []
+  },
+  {
+    "id": "bc-holiday-spritz",
+    "title": "Holiday Spritz with Butter Rum Glaze",
+    "collection": "collected",
+    "source": "Betty Crocker's Cooky Book (typed copy in Nonna's binder)",
+    "yield": "about 6 dozen",
+    "yieldNum": 6,
+    "yieldUnit": "dozen",
+    "prep": null,
+    "cook": "7–10 min",
+    "total": null,
+    "oven": "400°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "soft butter"
+      },
+      {
+        "q": "2/3",
+        "u": "cup",
+        "n": "sugar"
+      },
+      {
+        "q": "3",
+        "u": null,
+        "n": "egg yolks"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "rum flavoring"
+      },
+      {
+        "q": "2 1/2",
+        "u": "cups",
+        "n": "Gold Medal flour"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Food coloring"
+      },
+      {
+        "q": "1/4",
+        "u": "cup",
+        "n": "butter",
+        "s": "Butter Rum Glaze"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "sifted confectioners' sugar",
+        "s": "Butter Rum Glaze"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "rum flavoring",
+        "s": "Butter Rum Glaze"
+      },
+      {
+        "q": "1–2",
+        "u": "tsp",
+        "n": "hot water",
+        "s": "Butter Rum Glaze"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 400°F. Mix the butter, sugar, egg yolks and rum flavoring thoroughly. Work in the flour. Tint the dough with food coloring to light pastel shades.",
+      "Using one-fourth of the dough at a time, force it through a cookie press onto an ungreased baking sheet.",
+      "Bake 7–10 minutes, until set but not brown. Cool.",
+      "Glaze: melt the butter in a saucepan. Blend in the confectioners' sugar and rum flavoring. Stir in hot water until the glaze spreads smoothly. Tint to match the cookies and glaze the cooled cookies."
+    ],
+    "notes": []
+  },
+  {
+    "id": "bc-merry-christmas-cookies",
+    "title": "Merry Christmas Cookies",
+    "collection": "collected",
+    "source": "Betty Crocker's Cooky Book (typed copy in Nonna's binder)",
+    "yield": "about 5 dozen",
+    "yieldNum": 5,
+    "yieldUnit": "dozen",
+    "prep": null,
+    "cook": "8–10 min",
+    "total": null,
+    "oven": "375°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1/3",
+        "u": "cup",
+        "n": "soft shortening"
+      },
+      {
+        "q": "1/3",
+        "u": "cup",
+        "n": "sugar"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg"
+      },
+      {
+        "q": "2/3",
+        "u": "cup",
+        "n": "honey"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "lemon flavoring"
+      },
+      {
+        "q": "2 3/4",
+        "u": "cups",
+        "n": "Gold Medal flour"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Icing and decorations"
+      }
+    ],
+    "steps": [
+      "Mix the shortening, sugar, egg, honey and flavoring thoroughly.",
+      "Blend the flour, soda and salt; stir in. Chill the dough.",
+      "Heat the oven to 375°F. Roll the dough ¼ inch thick. Cut into desired shapes. Place 1 inch apart on a lightly greased baking sheet.",
+      "Bake 8–10 minutes. When cool, ice and decorate as desired."
+    ],
+    "notes": []
+  },
+  {
+    "id": "bc-candy-cane-cookies",
+    "title": "Candy Cane Cookies",
+    "collection": "collected",
+    "source": "Betty Crocker's Cooky Book (typed copy in Nonna's binder)",
+    "yield": "about 4 dozen",
+    "yieldNum": 4,
+    "yieldUnit": "dozen",
+    "prep": null,
+    "cook": "about 9 min",
+    "total": null,
+    "oven": "375°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "soft shortening (half butter)"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "sifted confectioners' sugar"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg"
+      },
+      {
+        "q": "1 1/2",
+        "u": "tsp",
+        "n": "almond extract"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "2 1/2",
+        "u": "cups",
+        "n": "sifted Gold Medal flour"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "red food coloring"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "crushed peppermint candy",
+        "s": "Topping"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "sugar",
+        "s": "Topping"
+      }
+    ],
+    "steps": [
+      "Mix the shortening, sugar, egg, almond extract and vanilla thoroughly. Sift together and stir in the flour and salt.",
+      "Divide the dough in halves. Blend the red food coloring into one half.",
+      "Roll 1 tsp of each color into a strip about 4 inches long. Place the strips side by side, press lightly together and twist like a rope. Place on an ungreased cookie sheet and curve the top down to form the handle of the cane.",
+      "Bake about 9 minutes at 375°F.",
+      "While warm, remove with a spatula and sprinkle with the peppermint candy mixed with the sugar."
+    ],
+    "notes": []
+  },
+  {
+    "id": "bc-lemon-snowdrops",
+    "title": "Lemon Snowdrops",
+    "collection": "collected",
+    "source": "Betty Crocker's Cooky Book (typed copy in Nonna's binder)",
+    "yield": "about 5 dozen cookies",
+    "yieldNum": 5,
+    "yieldUnit": "dozen cookies",
+    "prep": null,
+    "cook": "8–10 min",
+    "total": null,
+    "oven": "400°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [
+      "Christmas"
+    ],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "butter"
+      },
+      {
+        "q": "1/2",
+        "u": "cup",
+        "n": "sifted confectioners' sugar, plus more for rolling"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "lemon flavoring"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "Gold Medal flour"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "salt"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Lemon curd, for filling"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 400°F. Cream the butter and sugar. Add the flavoring, flour and salt; mix well.",
+      "Measure level teaspoons of dough, round into balls and flatten slightly. Place 1 inch apart on an ungreased baking sheet.",
+      "Bake 8–10 minutes. Cool.",
+      "Put together in pairs with lemon filling. Roll in confectioners' sugar."
+    ],
+    "notes": [
+      "Added: the sheet's Lemon Butter Filling is on a page that wasn't in the binder photos; store-bought lemon curd works in its place."
+    ]
+  },
+  {
+    "id": "weight-loss-vegetable-soup",
+    "title": "Weight Loss Vegetable Soup",
+    "collection": "collected",
+    "source": "Spend With Pennies, from Nonna's binder",
+    "yield": "14 cups",
+    "yieldNum": 14,
+    "yieldUnit": "cups",
+    "prep": "10 min",
+    "cook": "18 min",
+    "total": "28 min",
+    "oven": null,
+    "course": [
+      "Soups & Stews"
+    ],
+    "main": [
+      "Vegetarian"
+    ],
+    "season": [
+      "Winter"
+    ],
+    "method": [],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "1",
+        "u": null,
+        "n": "small onion, diced"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "cloves garlic, minced"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "diced carrots"
+      },
+      {
+        "q": "4",
+        "u": "cups",
+        "n": "chopped cabbage (about 1/4 head)"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "green beans (1-inch pieces)"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "whole bell peppers, chopped"
+      },
+      {
+        "q": "1",
+        "u": "can (28 oz)",
+        "n": "low-sodium diced tomatoes"
+      },
+      {
+        "q": "6",
+        "u": "cups",
+        "n": "low-sodium beef broth"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "tomato paste"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "bay leaves"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "each thyme and basil"
+      },
+      {
+        "q": null,
+        "u": null,
+        "n": "Pepper, to taste"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "broccoli florets"
+      },
+      {
+        "q": "2",
+        "u": "cups",
+        "n": "sliced zucchini"
+      }
+    ],
+    "steps": [
+      "In a large pot, cook the onion, garlic and carrots in a little oil or broth over medium heat until the onion is tender, about 5 minutes.",
+      "Add the cabbage, green beans, peppers, tomatoes, broth, tomato paste, bay leaves, thyme, basil and pepper. Bring to a boil, then simmer 10 minutes.",
+      "Add the broccoli and zucchini and simmer 5–8 minutes more, until tender. Remove the bay leaves."
+    ],
+    "notes": [
+      "Added: the printout's instructions were cut off in the binder, so the steps are standard for this soup.",
+      "Freezes well in single servings."
+    ],
+    "tt": true
+  },
+  {
+    "id": "chicken-casablanca",
+    "title": "Chicken Casablanca",
+    "collection": "collected",
+    "source": "Web printout in Nonna's binder",
+    "yield": null,
+    "yieldNum": null,
+    "yieldUnit": null,
+    "prep": null,
+    "cook": "4–6 hr",
+    "total": null,
+    "oven": null,
+    "course": [
+      "Main Dishes"
+    ],
+    "main": [
+      "Chicken"
+    ],
+    "season": [],
+    "method": [
+      "Slow cooker"
+    ],
+    "isBaked": false,
+    "ingredients": [
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "olive oil"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "large onions, sliced"
+      },
+      {
+        "q": "1",
+        "u": "tsp",
+        "n": "fresh ginger, grated"
+      },
+      {
+        "q": "3",
+        "u": null,
+        "n": "cloves garlic, minced"
+      },
+      {
+        "q": "3",
+        "u": "lbs",
+        "n": "chicken pieces, skinned"
+      },
+      {
+        "q": "3",
+        "u": null,
+        "n": "large carrots, diced"
+      },
+      {
+        "q": "2",
+        "u": null,
+        "n": "large potatoes, peeled and diced"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "raisins"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "cumin"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "turmeric"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt and pepper"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "cinnamon"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "cayenne pepper"
+      },
+      {
+        "q": "1",
+        "u": "can (14.5 oz)",
+        "n": "chopped tomatoes"
+      },
+      {
+        "q": "3",
+        "u": null,
+        "n": "medium zucchini, sliced 1 inch thick"
+      },
+      {
+        "q": "1",
+        "u": "can (15 oz)",
+        "n": "garbanzo beans, drained"
+      },
+      {
+        "q": "2",
+        "u": "Tbsp",
+        "n": "parsley, chopped"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "cilantro"
+      }
+    ],
+    "steps": [
+      "Sauté the onions, ginger and garlic in the oil. Transfer to a crockpot.",
+      "Brown the chicken in the same pan over medium heat. Add the carrots, potatoes and zucchini to the crockpot and place the chicken on top of the vegetables.",
+      "Stir the seasonings together in a small bowl and sprinkle over the chicken. Add the raisins and tomatoes.",
+      "Cover and cook on high for 4–6 hours. Add the beans, parsley and cilantro 30 minutes before serving.",
+      "Serve over cooked rice or couscous."
+    ],
+    "notes": []
+  },
+  {
+    "id": "crisco-chewy-oatmeal-cookies",
+    "title": "Crisco Chewy Oatmeal Cookies",
+    "collection": "collected",
+    "source": "Crisco can lid, from Nonna's binder",
+    "yield": "about 2½ dozen",
+    "yieldNum": 2,
+    "yieldUnit": "½ dozen",
+    "prep": null,
+    "cook": "10–12 min",
+    "total": null,
+    "oven": "375°F",
+    "course": [
+      "Cookies & Bars"
+    ],
+    "main": [],
+    "season": [],
+    "method": [],
+    "isBaked": true,
+    "ingredients": [
+      {
+        "q": "3/4",
+        "u": "cup",
+        "n": "Butter Flavor Crisco shortening"
+      },
+      {
+        "q": "1 1/4",
+        "u": "cups",
+        "n": "firmly packed light brown sugar"
+      },
+      {
+        "q": "1",
+        "u": null,
+        "n": "egg"
+      },
+      {
+        "q": "1/3",
+        "u": "cup",
+        "n": "milk"
+      },
+      {
+        "q": "1 1/2",
+        "u": "tsp",
+        "n": "vanilla"
+      },
+      {
+        "q": "3",
+        "u": "cups",
+        "n": "Quaker oats (quick or old fashioned, uncooked)"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "all-purpose flour"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "baking soda"
+      },
+      {
+        "q": "1/2",
+        "u": "tsp",
+        "n": "salt (optional)"
+      },
+      {
+        "q": "1/4",
+        "u": "tsp",
+        "n": "cinnamon"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "raisins"
+      },
+      {
+        "q": "1",
+        "u": "cup",
+        "n": "coarsely chopped walnuts"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 375°F. Lightly grease a baking sheet with Butter Flavor Crisco.",
+      "Combine the Crisco, brown sugar, egg, milk and vanilla in a large bowl. Beat at medium speed until well blended.",
+      "Combine the oats, flour, baking soda, salt and cinnamon. Mix into the creamed mixture at low speed just until blended. Stir in the raisins and nuts.",
+      "Drop rounded tablespoonfuls of dough 2 inches apart onto the baking sheet. Bake 10–12 minutes, until lightly browned. Cool 2 minutes on the sheet, then move to a rack."
+    ],
+    "notes": []
   }
 ]
