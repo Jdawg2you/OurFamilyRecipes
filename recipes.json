@@ -7346,8 +7346,8 @@
   {
     "id": "hot-crab-dip",
     "title": "Hot Crab Dip",
-    "collection": "family",
-    "source": null,
+    "collection": "collected",
+    "source": "Kim, via Nonna's recipe binder",
     "yield": "about 4 cups",
     "yieldNum": 4,
     "yieldUnit": "cups",
@@ -7434,14 +7434,7 @@
       "Distinct from Mama's Crab Dip — that one is a microwave dip with powdered sugar; this one bakes.",
       "Kim's card in Nonna's binder is a double batch: 1 lb crabmeat, 16 oz cream cheese, 8 oz sour cream, 4 Tbsp mayonnaise, 1 tsp lemon juice, ½ tsp dry mustard, a dash of garlic salt and ⅔ cup sharp cheese; fold in the crab, sprinkle cheese on top and bake at 350°F about 45 minutes, until firm."
     ],
-    "people": [
-      "Kim"
-    ],
-    "from": {
-      "kind": "kitchen",
-      "called": "Kim",
-      "side": "A family friend, from Nonna's binder"
-    }
+    "tt": true
   },
   {
     "id": "meatballs",
