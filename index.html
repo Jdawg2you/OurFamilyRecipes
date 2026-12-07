@@ -28,6 +28,7 @@
   --paper:#EDE9E1; --card:#FCFAF5; --ink:#1B1A17; --ink2:#4A473F; --ink3:#7C776B;
   --pot:#14543F; --pot-soft:#E3EDE7; --brick:#8C2F1E; --brick-soft:#F3E4E0;
   --gold:#C08A21; --rule:#DCD6C8;
+  --ribbon:#1E3A6E; --ribbon-soft:#E7EDF7;
   --display:"Fraunces",Georgia,serif; --body:"Public Sans",system-ui,-apple-system,sans-serif;
 }
 *{box-sizing:border-box}
@@ -108,6 +109,52 @@ a{color:var(--pot)}
 .empty{grid-column:1/-1;text-align:center;padding:56px 20px;color:var(--ink3)}
 .empty h3{font-family:var(--display);color:var(--ink);margin:0 0 7px}
 .hidden{display:none !important}
+
+/* ---------- tried & true (blue ribbon, gold accent) ---------- */
+.ttb{display:inline-flex;align-items:center;gap:5px;align-self:flex-start;font-size:12px;font-weight:700;
+  color:var(--ribbon);background:var(--ribbon-soft);border-radius:999px;padding:3px 10px 3px 4px;line-height:1.2}
+.ttb svg{width:17px;height:17px;flex:0 0 auto}
+.ttb .c{font-weight:600;color:var(--ink2)}
+.dhead .ttb{margin-top:10px;font-size:13px}
+/* corner ribbon on each card */
+.rc{position:relative}
+.rc.has-rib .tag{padding-right:44px}
+.rc.has-rib h3{padding-right:28px}
+.rc-rib{position:absolute;top:10px;right:12px;display:flex;flex-direction:column;align-items:center;gap:1px;pointer-events:none}
+.rc-rib svg{width:34px;height:34px;filter:drop-shadow(0 1px 1.5px rgba(30,58,110,.25))}
+.rc-rib .n{font-size:10.5px;font-weight:700;color:var(--ribbon);line-height:1}
+/* Tried & True toggle, end of the Method row */
+.tt-toggle{margin-left:auto;display:inline-flex;align-items:center;gap:9px;cursor:pointer;appearance:none;
+  font-family:var(--body);font-size:13.5px;font-weight:700;color:var(--ribbon);background:var(--ribbon-soft);
+  border:1.5px solid #C9D5EA;border-radius:999px;padding:5px 7px 5px 8px;line-height:1.2;align-self:center}
+.tt-toggle svg{width:22px;height:22px;flex:0 0 auto}
+.tt-toggle .sw{position:relative;width:36px;height:21px;border-radius:999px;background:#B9C3D3;transition:background .15s;flex:0 0 auto}
+.tt-toggle .sw::after{content:"";position:absolute;top:2.5px;left:2.5px;width:16px;height:16px;border-radius:50%;background:#fff;
+  box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .15s}
+.tt-toggle[aria-checked="true"]{background:var(--ribbon);border-color:var(--ribbon);color:#fff}
+.tt-toggle[aria-checked="true"] .sw{background:var(--gold)}
+.tt-toggle[aria-checked="true"] .sw::after{transform:translateX(15px)}
+.tt-toggle:hover{border-color:var(--ribbon)}
+.tt-toggle:focus-visible{outline:2.5px solid var(--ribbon);outline-offset:2px}
+@media(max-width:700px){.frow .fchips{flex-basis:100%}.tt-toggle{margin-left:0;margin-top:4px}}
+.chip.tt{display:inline-flex;align-items:center;gap:6px}
+.chip.tt svg{width:16px;height:16px}
+.chip.tt:hover{border-color:var(--ribbon);color:var(--ribbon)}
+.chip.tt[aria-pressed="true"]{background:var(--ribbon);border-color:var(--ribbon);color:#fff}
+.tt-box{border-top:1.5px solid var(--rule);background:#F3F6FB;padding:24px 26px}
+.tt-head{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.tt-head svg{width:44px;height:44px;flex:0 0 auto}
+.tt-head .tt-t{flex:1;min-width:200px}
+.tt-head h4{font-family:var(--display);font-weight:700;font-size:21px;color:var(--ribbon);margin:0;letter-spacing:-.01em}
+.tt-sub{font-size:14px;color:var(--ink2);margin-top:2px;line-height:1.45}
+.tt-list{display:grid;gap:10px}
+.tt-item{background:#fff;border:1.5px solid #D5DEEC;border-radius:10px;padding:12px 15px}
+.tt-item .who{font-size:13.5px;font-weight:700;color:var(--ribbon)}
+.tt-item .when{font-size:12px;color:var(--ink3);margin-left:8px;font-weight:400}
+.tt-item p{margin:5px 0 0;font-size:14.5px;line-height:1.5;color:var(--ink2)}
+.tt-box .fn-form input[type=date]{font-family:var(--body);font-size:15px;color:var(--ink);border:1.5px solid var(--rule);
+  border-radius:8px;padding:9px 11px;background:#fff;max-width:220px}
+@media(max-width:560px){.tt-box{padding:20px 18px}.tt-head svg{width:38px;height:38px}}
 </style>
 </head>
 <body><style>
@@ -259,8 +306,17 @@ footer{border-top:1.5px solid var(--rule);padding:22px 0 44px;font-size:12.5px;c
 ------------------------------------------------------------------ */
 var NOTES_ENDPOINT = "https://script.google.com/macros/s/AKfycbzGD34hF-Sdy48nVFM4YS0k5RHuj3mpI7-n4tc0DvaUq3eBhx7lFqRc1oikVW9vzWpG/exec";
 
+/* ------------------------------------------------------------------
+   TRIED & TRUE
+   Separate Apps Script + sheet ("Recipe Tried and True"). Anyone who
+   makes a recipe adds their name and the date; family recipes count as
+   tried and true automatically.
+------------------------------------------------------------------ */
+var TT_ENDPOINT = "https://script.google.com/macros/s/AKfycbx10Sd0JyJUNlpEwtJdkkwcZtdJKYE1v0N62aJDD8-EWs2XpNuEPe9O638yRpdBSQ-uEg/exec";
+var TT_COUNTS = {};
+
 var DATA=[], READY=false;
-var STATE={tab:"family", q:"", course:"", method:"", main:[], season:[], who:"", open:null, scale:1};
+var STATE={tab:"family", q:"", course:"", method:"", main:[], season:[], who:"", open:null, scale:1, tt:false, sort:""};
 
 var COURSES=["Appetizers & Dips","Breakfast","Breads & Rolls","Main Dishes","Sides","Soups & Stews","Salads","Sauces & Marinades","Cakes & Pies","Cookies & Bars","Candy","Beverages","Frozen Desserts"];
 var MAINS=["Beef","Pork","Chicken","Turkey","Seafood","Cheese","Cream Cheese","Vegetarian","Potato","Rice","Pasta","Flour & Yeast","Chocolate","Peanut Butter","Fruit"];
@@ -308,6 +364,41 @@ function fmtQ(p,mult){
   return fmtNum(p.a*mult);
 }
 function el(tag,cls,txt){var e=document.createElement(tag); if(cls)e.className=cls; if(txt!=null)e.textContent=txt; return e;}
+
+/* ---------- tried & true helpers ---------- */
+function ttCount(r){ return TT_COUNTS[r.id]||0; }
+function isTT(r){ return r.collection==="family" || ttCount(r)>0; }
+function ribbon(){
+  var ns="http://www.w3.org/2000/svg";
+  var svg=document.createElementNS(ns,"svg");
+  svg.setAttribute("viewBox","0 0 24 24"); svg.setAttribute("aria-hidden","true"); svg.setAttribute("focusable","false");
+  svg.innerHTML='<path d="M8 13 5.2 22.2l3.5-1.5 2.4 2.8 1.3-9.2z" fill="#2E5394"/>'+
+    '<path d="M16 13l2.8 9.2-3.5-1.5-2.4 2.8-1.3-9.2z" fill="#2E5394"/>'+
+    '<circle cx="12" cy="9.2" r="8.2" fill="#1E3A6E"/>'+
+    '<circle cx="12" cy="9.2" r="6.1" fill="none" stroke="#C08A21" stroke-width="1.4"/>'+
+    '<path d="M9 9.4l2.1 2.1 4-4.3" fill="none" stroke="#E2B04A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>';
+  return svg;
+}
+function ttBadge(r){
+  var b=el("span","ttb");
+  b.appendChild(ribbon());
+  b.appendChild(document.createTextNode("Tried & True"));
+  var n=ttCount(r);
+  if(n) b.appendChild(el("span","c","· "+n));
+  b.setAttribute("title", n ? ("Made "+n+" time"+(n>1?"s":"")+" by the family") : "Family recipe");
+  return b;
+}
+function loadCounts(){
+  if(!TT_ENDPOINT || TT_ENDPOINT.indexOf("%%")===0) return;
+  fetch(TT_ENDPOINT)
+    .then(function(r){ return r.json(); })
+    .then(function(j){
+      if(!(j&&j.ok&&j.counts)) return;
+      TT_COUNTS=j.counts;
+      if(!STATE.open) render();
+    })
+    .catch(function(){});
+}
 </script>
 <script>
 "use strict";
@@ -329,6 +420,7 @@ function matches(r){
   if(STATE.course && r.course.indexOf(STATE.course)===-1) return false;
   if(STATE.method && r.method.indexOf(STATE.method)===-1) return false;
   if(STATE.who && (r.people||[]).indexOf(STATE.who)===-1) return false;
+  if(STATE.tt && !isTT(r)) return false;
   if(STATE.main.length){
     var hitM=false;
     for(var i=0;i<STATE.main.length;i++){ if(r.main.indexOf(STATE.main[i])>-1){ hitM=true; break; } }
@@ -341,7 +433,16 @@ function matches(r){
   }
   return searchHit(r,STATE.q).ok;
 }
-function visible(){ return DATA.filter(matches); }
+function visible(){
+  var rows=DATA.filter(matches);
+  if(STATE.sort==="made"){
+    var pos={}; DATA.forEach(function(r,i){ pos[r.id]=i; });
+    rows.sort(function(a,b){
+      return (ttCount(b)-ttCount(a)) || ((isTT(b)?1:0)-(isTT(a)?1:0)) || (pos[a.id]-pos[b.id]);
+    });
+  }
+  return rows;
+}
 
 /* ---------- facet rows ---------- */
 function facetRow(label,hint,values,isOn,onPick){
@@ -397,10 +498,43 @@ function renderFacets(){
   f.appendChild(facetRow("Season & occasion","pick any \u2014 any match",SEASONS,
     function(v){return STATE.season.indexOf(v)>-1;},
     function(v){ var i=STATE.season.indexOf(v); if(i>-1)STATE.season.splice(i,1); else STATE.season.push(v); }));
-  f.appendChild(facetRow("Method","pick one",METHODS,
+  var mrow=facetRow("Method","pick one",METHODS,
     function(v){return STATE.method===v;},
-    function(v){ STATE.method = (STATE.method===v?"":v); }));
+    function(v){ STATE.method = (STATE.method===v?"":v); });
+  mrow.appendChild(ttToggle());
+  f.appendChild(mrow);
   var pr=peopleRow(); if(pr) f.appendChild(pr);
+}
+function ttToggle(){
+  var b=el("button","tt-toggle"); b.type="button";
+  b.setAttribute("role","switch");
+  b.setAttribute("aria-checked",STATE.tt?"true":"false");
+  b.appendChild(ribbon());
+  b.appendChild(document.createTextNode("Tried & True only"));
+  b.appendChild(el("span","sw"));
+  b.addEventListener("click",function(){
+    STATE.tt=!STATE.tt; saveTT(); replace(); render();
+  });
+  return b;
+}
+function saveTT(){ try{ localStorage.setItem("ofr_tt",STATE.tt?"1":"0"); }catch(e){} }
+function ttRow(){
+  var row=el("div","frow");
+  var lab=el("div","flabel"); lab.appendChild(document.createTextNode("Tried & True"));
+  lab.appendChild(el("div","hint","made by the family")); row.appendChild(lab);
+  var box=el("div","fchips");
+  var n=DATA.filter(function(r){ return (STATE.tab==="all"||r.collection===STATE.tab) && isTT(r); }).length;
+  var b1=el("button","chip tt"); b1.type="button";
+  b1.appendChild(ribbon()); b1.appendChild(document.createTextNode("Tried & True only ("+n+")"));
+  b1.setAttribute("aria-pressed",STATE.tt?"true":"false");
+  b1.addEventListener("click",function(){ STATE.tt=!STATE.tt; replace(); render(); });
+  box.appendChild(b1);
+  var b2=el("button","chip tt","Most made first"); b2.type="button";
+  b2.setAttribute("aria-pressed",STATE.sort==="made"?"true":"false");
+  b2.addEventListener("click",function(){ STATE.sort=(STATE.sort==="made"?"":"made"); replace(); render(); });
+  box.appendChild(b2);
+  row.appendChild(box);
+  return row;
 }
 
 /* ---------- cards ---------- */
@@ -417,6 +551,13 @@ function card(r){
   b.type="button";
   b.appendChild(el("div","tag",r.collection==="family"?"Family recipe":"Collected"));
   b.appendChild(el("h3",null,r.title));
+  if(isTT(r)){
+    b.classList.add("has-rib");
+    var rb=el("span","rc-rib"); rb.appendChild(ribbon());
+    var cn=ttCount(r); if(cn) rb.appendChild(el("span","n","\u00d7"+cn));
+    b.setAttribute("title", cn ? ("Tried & True \u00b7 made "+cn+" time"+(cn>1?"s":"")+" by the family") : "Tried & True \u00b7 family recipe");
+    b.appendChild(rb);
+  }
   if(r.people&&r.people.length) b.appendChild(el("div","who",r.people.join(" \u00b7 ")));
   var hit=searchHit(r,STATE.q);
   if(hit.ing) b.appendChild(el("div","hit","Contains "+hit.ing));
@@ -456,6 +597,7 @@ function detail(r){
 
   head.appendChild(el("h2",null,r.title));
   if(r.collection==="family") head.appendChild(el("div","famtag","Family recipe"));
+  var ttHost=el("div"); if(isTT(r)) ttHost.appendChild(ttBadge(r)); head.appendChild(ttHost);
   if(r.people&&r.people.length){
     var pp=el("div","peeps"); pp.appendChild(document.createTextNode("More from"));
     r.people.forEach(function(p){
@@ -542,6 +684,7 @@ function detail(r){
   d.appendChild(cols);
 
   d.appendChild(fromBlock(r));
+  d.appendChild(triedTrue(r,ttHost));
   d.appendChild(familyNotes(r));
   return d;
 }
@@ -684,6 +827,123 @@ function noteForm(r,list,done){
 <script>
 "use strict";
 
+/* ---------- tried & true section ---------- */
+var TT_CACHE={};
+function ttLive(){ return !!TT_ENDPOINT && TT_ENDPOINT.indexOf("%%")!==0; }
+function todayISO(){
+  var d=new Date(); var m=d.getMonth()+1, dd=d.getDate();
+  return d.getFullYear()+"-"+(m<10?"0":"")+m+"-"+(dd<10?"0":"")+dd;
+}
+function fmtDay(s){
+  var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(s||""));
+  if(!m) return fmtDate(s);
+  return new Date(+m[1],+m[2]-1,+m[3]).toLocaleDateString(undefined,{year:"numeric",month:"long",day:"numeric"});
+}
+function loadMarks(id,cb){
+  if(!ttLive()){ cb(null); return; }
+  if(TT_CACHE[id]){ cb(TT_CACHE[id]); return; }
+  fetch(TT_ENDPOINT+"?recipe_id="+encodeURIComponent(id))
+    .then(function(r){ return r.json(); })
+    .then(function(j){ if(!(j&&j.ok)){ cb(null); return; } TT_CACHE[id]=j.marks||[]; cb(TT_CACHE[id]); })
+    .catch(function(){ cb(null); });
+}
+function ttSubText(r,n){
+  var t=n+" time"+(n===1?"":"s");
+  if(r.collection==="family") return n ? ("A family recipe, made "+t+" by the family here.")
+    : "A family recipe, so it’s tried and true already. Made it lately? Add your name.";
+  return n ? ("Made "+t+" by the family. Made it too? Add your name.")
+    : "Nobody has marked this one yet. Make it, love it, and give it the blue ribbon.";
+}
+function triedTrue(r,badgeHost){
+  var wrap=el("div","tt-box");
+  var head=el("div","tt-head");
+  head.appendChild(ribbon());
+  var t=el("div","tt-t");
+  t.appendChild(el("h4",null,"Tried & True"));
+  var sub=el("div","tt-sub",ttSubText(r,ttCount(r)));
+  t.appendChild(sub);
+  head.appendChild(t);
+  var btn=el("button","fn-add","I made this"); btn.type="button";
+  head.appendChild(btn);
+  wrap.appendChild(head);
+
+  var formHost=el("div"); wrap.appendChild(formHost);
+  var list=el("div","tt-list"); wrap.appendChild(list);
+
+  var open=false;
+  function closeForm(){ open=false; btn.textContent="I made this"; formHost.innerHTML=""; }
+  btn.addEventListener("click",function(){
+    if(open){ closeForm(); return; }
+    open=true; btn.textContent="Cancel"; formHost.innerHTML="";
+    formHost.appendChild(ttForm(r,function(){ closeForm(); render(); }));
+  });
+
+  function paint(rows){
+    list.innerHTML="";
+    if(!rows) return;
+    var n=rows.length;
+    if(TT_COUNTS[r.id]!==n){
+      if(n) TT_COUNTS[r.id]=n; else delete TT_COUNTS[r.id];
+      badgeHost.innerHTML=""; if(isTT(r)) badgeHost.appendChild(ttBadge(r));
+    }
+    sub.textContent=ttSubText(r,n);
+    rows.forEach(function(m){
+      var it=el("div","tt-item");
+      var who=el("div","who",m.name||"Someone");
+      who.appendChild(el("span","when","made it "+fmtDay(m.made_on||m.timestamp)));
+      it.appendChild(who);
+      if(m.note) it.appendChild(el("p",null,m.note));
+      list.appendChild(it);
+    });
+  }
+  if(!ttLive()){ btn.disabled=true; sub.textContent="Tried & True is not connected yet."; }
+  else loadMarks(r.id,paint);
+  return wrap;
+}
+function ttForm(r,done){
+  var f=el("div","fn-form");
+  f.appendChild(el("label",null,"Your name"));
+  var name=document.createElement("input"); name.type="text"; name.maxLength=60; name.placeholder="Who made it?";
+  try{ name.value=localStorage.getItem("ofr_name")||""; }catch(e){}
+  f.appendChild(name);
+  f.appendChild(el("label",null,"When did you make it?"));
+  var day=document.createElement("input"); day.type="date"; day.value=todayISO(); day.max=todayISO();
+  f.appendChild(day);
+  f.appendChild(el("label",null,"Anything to add? (optional)"));
+  var note=document.createElement("textarea"); note.maxLength=600; note.placeholder="Doubled the cream cheese layer. Gone in ten minutes.";
+  f.appendChild(note);
+  var row=el("div","fn-row");
+  var save=el("button","fn-add","Mark it Tried & True"); save.type="button"; row.appendChild(save);
+  var status=el("div","fn-status"); row.appendChild(status);
+  f.appendChild(row);
+  f.appendChild(el("div","fn-note","Make it again later? Mark it again. Every time counts."));
+
+  save.addEventListener("click",function(){
+    var nm=name.value.trim();
+    if(!nm){ status.className="fn-status err"; status.textContent="Add your name first."; name.focus(); return; }
+    var dv=/^\d{4}-\d{2}-\d{2}$/.test(day.value)?day.value:todayISO();
+    if(dv>todayISO()) dv=todayISO();
+    status.className="fn-status"; status.textContent="Saving..."; save.disabled=true;
+    try{ localStorage.setItem("ofr_name",nm); }catch(e){}
+    fetch(TT_ENDPOINT,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},
+      body:JSON.stringify({recipe_id:r.id,name:nm,made_on:dv,note:note.value.trim()})})
+      .then(function(x){ return x.json(); })
+      .then(function(j){
+        if(j&&j.ok){
+          delete TT_CACHE[r.id];
+          TT_COUNTS[r.id]=(TT_COUNTS[r.id]||0)+1;
+          status.className="fn-status ok"; status.textContent="Tried & True! Thank you.";
+          setTimeout(done,900);
+        } else { save.disabled=false; status.className="fn-status err"; status.textContent="That did not save. Try again."; }
+      })
+      .catch(function(){ save.disabled=false; status.className="fn-status err"; status.textContent="That did not save. Try again."; });
+  });
+  return f;
+}
+</script>
+<script>
+"use strict";
+
 /* ---------- history ---------- */
 function stateToHash(){
   var p=[];
@@ -695,11 +955,13 @@ function stateToHash(){
   if(STATE.method) p.push("method="+encodeURIComponent(STATE.method));
   if(STATE.main.length) p.push("main="+encodeURIComponent(STATE.main.join("|")));
   if(STATE.season.length) p.push("season="+encodeURIComponent(STATE.season.join("|")));
+  if(STATE.tt) p.push("tt=1");
+  if(STATE.sort) p.push("sort="+STATE.sort);
   return p.length?("#"+p.join("&")):"#";
 }
 function hashToState(){
   var h=location.hash.replace(/^#/,"");
-  var o={tab:"family",q:"",course:"",method:"",main:[],season:[],who:"",open:null};
+  var o={tab:"family",q:"",course:"",method:"",main:[],season:[],who:"",open:null,tt:false,sort:""};
   h.split("&").forEach(function(kv){
     if(!kv) return;
     var i=kv.indexOf("="); if(i<0) return;
@@ -712,12 +974,14 @@ function hashToState(){
     else if(k==="method") o.method=v;
     else if(k==="main") o.main=v?v.split("|"):[];
     else if(k==="season") o.season=v?v.split("|"):[];
+    else if(k==="tt") o.tt=(v==="1");
+    else if(k==="sort") o.sort=(v==="made"?"made":"");
   });
   return o;
 }
 function applyState(o){
   STATE.tab=o.tab; STATE.q=o.q; STATE.course=o.course; STATE.method=o.method;
-  STATE.main=o.main; STATE.season=o.season; STATE.who=o.who; STATE.open=o.open;
+  STATE.main=o.main; STATE.season=o.season; STATE.who=o.who; STATE.open=o.open; STATE.tt=o.tt; STATE.sort=o.sort;
   var qi=document.getElementById("q"); if(qi&&qi.value!==STATE.q) qi.value=STATE.q;
 }
 function push(){ history.pushState(null,"",stateToHash()); }
@@ -779,7 +1043,7 @@ function render(){
   }
   var n=rows.length;
   document.getElementById("countLine").textContent=
-    n===DATA.length ? ("Showing all "+n+" recipes") : ("Showing "+n+" of "+DATA.length+" recipes")+(STATE.who?(" \u00b7 connected to "+STATE.who):"");
+    n===DATA.length ? ("Showing all "+n+" recipes") : ("Showing "+n+" of "+DATA.length+" recipes")+(STATE.who?(" \u00b7 connected to "+STATE.who):"")+(STATE.tt?" \u00b7 Tried & True":"")+(STATE.sort==="made"?" \u00b7 most made first":"");
 }
 
 /* ---------- wiring ---------- */
@@ -790,22 +1054,25 @@ document.getElementById("q").addEventListener("input",function(e){
   t.addEventListener("click",function(){ STATE.tab=t.getAttribute("data-tab"); if(STATE.tab==="collected") STATE.who=""; push(); render(); });
 });
 document.getElementById("clearAll").addEventListener("click",function(){
-  STATE.tab="family"; STATE.q=""; STATE.course=""; STATE.method=""; STATE.main=[]; STATE.season=[]; STATE.who="";
+  STATE.tab="family"; STATE.q=""; STATE.course=""; STATE.method=""; STATE.main=[]; STATE.season=[]; STATE.who=""; STATE.sort="";
   document.getElementById("q").value=""; push(); render();
 });
 
 document.getElementById("homeLink").addEventListener("click",function(e){
   e.preventDefault();
-  STATE.tab="family"; STATE.q=""; STATE.course=""; STATE.method=""; STATE.main=[]; STATE.season=[]; STATE.who="";
+  STATE.tab="family"; STATE.q=""; STATE.course=""; STATE.method=""; STATE.main=[]; STATE.season=[]; STATE.who=""; STATE.sort="";
   document.getElementById("q").value=""; goBrowse(true); window.scrollTo({top:0});
 });
 
 /* ---------- boot ---------- */
 function boot(data){
   DATA=data; READY=true;
-  applyState(hashToState());
+  var hs=hashToState();
+  if(!/(^|[#&])tt=/.test(location.hash)){ try{ hs.tt=(localStorage.getItem("ofr_tt")==="1"); }catch(e){} }
+  applyState(hs);
   replace();
   render();
+  loadCounts();
 }
 fetch("./recipes.json",{cache:"no-cache"})
   .then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
